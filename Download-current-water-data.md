@@ -58,31 +58,37 @@ none
 			"modifierUrl": string
 		}]
 		"trend": integer,
-		"situation": integer,
-		"owner": string,
-		"visibility": string //PUBLIC, PRIVATE,
-		"modifierPriority": integer //(From 1.3.0)
-		"modifier": string //(From 1.3.0)
+		"situation": integer
 	}]
 }
 ```
 
-## Parameters
-| Attribute     | Optional        | Example         | Description
+## Attributes
+| Name          | Optional        | Example         | Description
 | ------------- | --------------- | --------------- | -----------
-| username      | no              | john_doe        | Your unique username.
-| roles         | yes             | ?               | List of roles this user has.
-| realms        | yes             |                 | A list of realm objects.
-| realms.path   | no              | ?               | A realm path.
-| realms.name   | no              | admin           | A realm name.
-| apiKey        | no              | 641d0ede-86bf-4d2f-cbf5-b213bf2fe2a9 | A string to secure follow-up API calls to the PegelAlarm backend. See notes below.
-
+| name          | no              | Krems / Kremsmünster / at | The unique name for this station.
+| commonid      | no              | 205641-at       | The unique id of this measurement station.
+| country       | no              | Deutschland     | 
+| stationName   | no              | Kremsmünster    | 
+| water         | no              | Krems           | 
+| region        | yes             | Bayern          |  
+| latitude      | yes             | 48.134920       | 
+| longitude     | yes             | 14.060540       | 
+| positionKm    | yes             | 17.2            | 
+| altitudeM     | yes             | 345.0           | Distance above sea level
+| defaultWarnValueCm | yes        | 170.0           | 
+| defaultWarnValueM3s | yes       | 22.3            | 
+| defaultAlarmValueCm | yes       | 190.0           | 
+| defaultAlarmValueM3s | yes      | 30.5            | 
+| data          | yes             |                 | 
+| data.type     | no              | [height in cm\|flow in m3s] | 
+| data.value    | no              | 240.5           | 
+| data.requestDate | no           | 23.11.2016T09:13:15+0100 | 
+| data.sourceDate  | no           | 23.11.2016T08:45:00+0100 | 
+| trend         | yes             | -10             | 
+| situation     | yes             | 10              | 
+| visibility    | no              | PUBLIC          | 
 
 ## Errors
 | Code          | Description     | 
 | ------------- | --------------- | 
-| 401           | Bad Credentials |
-
-
-# Notes:
-Store the **apiKey** on the client side. You will need it later on to [create an authentication token](Creating an authentication token) which is needed for every single request to the PegelAlarm backend.
