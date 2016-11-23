@@ -57,4 +57,4 @@ _POST https://api.pegelalarm.at/api/login_
 
 
 # Notes:
-Store the **apiKey** on the client side. You will need it to [create an authentication token](Creating an authentication token) which is needed for every single request to the PegelAlarm backend.
+Store the **apiKey** on the client side. You will need it later on to [create an authentication token](Creating an authentication token) which is needed for every single request to the PegelAlarm backend.
