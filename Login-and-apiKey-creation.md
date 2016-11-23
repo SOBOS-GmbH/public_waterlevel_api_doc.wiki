@@ -39,8 +39,8 @@ _POST https://api.pegelalarm.at/api/login_
 }
 ```
 
-## Parameters
-| Attribute     | Optional        | Example         | Description
+## Attributes
+| Name          | Optional        | Example         | Description
 | ------------- | --------------- | --------------- | -----------
 | username      | no              | john_doe        | Your unique username.
 | roles         | yes             | ?               | List of roles this user has.
