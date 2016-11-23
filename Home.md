@@ -1,6 +1,6 @@
-Welcome to the pegelalarm_public_pas_doc wiki!
+Welcome to the public documentation of PegelAlarm services!
 
-The REST APIs provide programmatic access to read and write PegelAlarm data. Login, read water data or upload water data and more. The REST API identifies external applications and users using simplified OAuth. Responses are in JSON format.
+The REST APIs provide programmatic access to read and write PegelAlarm data.
 
 # First steps
 * Authentication
