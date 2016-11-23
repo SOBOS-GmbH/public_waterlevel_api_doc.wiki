@@ -7,9 +7,9 @@ request.addHeader("X-AUTH-TOKEN", authentication_token)
 ...
 ```
 
-## Calculation of authentication token
+## Calculation of an authentication token
 
-### Java
+### Java / Android
 ```Java
 package com.yourpackage.name
 
