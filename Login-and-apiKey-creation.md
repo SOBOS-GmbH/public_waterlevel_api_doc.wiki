@@ -1,4 +1,4 @@
-Use this service to log into the PegelAlarm system using a username and password. If you don't have a username and password write us to office@sobos.at
+Use this service to log into the PegelAlarm system using a username and password. If you don't have a username and password request it at office@sobos.at
 
 # Request: 
 POST https://api.pegelalarm.at/api/login
@@ -39,6 +39,16 @@ _POST https://api.pegelalarm.at/api/login_
 }
 ```
 
+## Parameters
+| Attribute     | Optional        | Example         | Description
+| ------------- | --------------- | --------------- | -----------
+| username      | no              | john_doe        | Your unique username.
+| roles         | yes             | ?               | List of roles this user has.
+| realms.path   | yes             | ?               | A realm path.
+| realms.name   | yes             | admin           | A realm name.
+| apiKey        | no              |                 | A string to secure follow up API calls to the PegelAlarm backend. See notes below.
+
+
 ## Errors
 | Code          | Description     | 
 | ------------- | --------------- | 
@@ -46,4 +56,4 @@ _POST https://api.pegelalarm.at/api/login_
 
 
 # Notes:
-Store the apiKey on the client side. You will need it to create a authentication token which is needed for every single request to the PegelAlarm backend.
+Store the **apiKey** on the client side. You will need it to [create an authentication token](Creating an authentication token) which is needed for every single request to the PegelAlarm backend.
