@@ -44,8 +44,9 @@ _POST https://api.pegelalarm.at/api/login_
 | ------------- | --------------- | --------------- | -----------
 | username      | no              | john_doe        | Your unique username.
 | roles         | yes             | ?               | List of roles this user has.
-| realms.path   | yes             | ?               | A realm path.
-| realms.name   | yes             | admin           | A realm name.
+| realms        | yes             |                 | A list of realm objects.
+| realms.path   | no              | ?               | A realm path.
+| realms.name   | no              | admin           | A realm name.
 | apiKey        | no              |                 | A string to secure follow up API calls to the PegelAlarm backend. See notes below.
 
 
