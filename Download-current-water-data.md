@@ -7,62 +7,63 @@ GET http://dev.pegelalarm.at/api/station/1.1/list
 | Parameter     | Required        | Default value   | Example(s)      | Description
 | ------------- | --------------- | --------------- | --------------- | -----------
 | countryCode   | no              |                 | AT              | An [[ISO 3166-1 alpha-2 country code|https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2]]
-| requestDateFrom | no            |                 | **********      | Request only data that has changed after this given time and date. Format: dd.MM.yyyy'T'HH:mm:ssZ
+| requestDateFrom | no            |                 | 31.03.2015T07:57:41%2B0200 | Filter data that has changed after this given time and date. **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
 | commonid      | no              |                 | 205641-at       | A unique id for a measurement station.
-| deviceType    | yes             |                 | IOS             | Allowed values: IOS, ANDROID, UNKNOWN
-
-commonid	commonid of the station	empty	 
-owner	Station owner's username	empty	 
-q	
-Text search on following fields: stationName, water, region
-empty	 
-qWater	
-Text search on following field: water
-empty	1.5.5
-qStationName	Text search on following field: stationName	empty	1.5.5
-qRegion	Text search on following field: region	empty	1.5.5
-qJunction	
-[ and | or ]
-Specific Query options (qStationName, qWater, qRegion) can be used together and are combined using the qJunction parameter, which defaults to 'and'.
-and	1.5.6
-bBoxLon1	Bounding Box filter first point longitude	empty	1.3.0
-bBoxLat1	Bounding Box filter first point latitude	empty	1.3.0
-bBoxLon2	Bounding Box filter second point longitude	empty	1.3.0
-bBoxLat2	Bounding Box filter second point longitude	empty	1.3.0
-
+| q             | no              |                 | Donau           | Text search on the following fields: _stationName, water, region_
+| qWater        | no              |                 | Donau           | Text search on the following fields: _water_
+| qStationName  | no              |                 | Budapest        | Text search on the following fields: _stationName_
+| qRegion       | no              |                 | Bayern          | Text search on the following fields: _region_
+| qJunction     | no              | and             | [ and \| or ]    | Specific query options (qStationName, qWater, qRegion) can be used together and are combined using the qJunction parameter.
+| bBoxLon1      | no              |                 | 48.137222       | Bounding Box filter first point longitude
+| bBoxLat1      | no              |                 | 11.575556       | Bounding Box filter first point latitude
+| bBoxLon2      | no              |                 | 48.187462       | Bounding Box filter second point longitude
+| bBoxLat2      | no              |                 | 14.936143       | Bounding Box filter second point latitude
 
 # HTTP Headers
+| Header name   | Example         | 
+| ------------- | --------------- |
+| X-AUTH-TOKEN  | NjQxZDBlZGUtODZiZi00ZDKmLWFiAjUtZjUyNGJmMWRiMmQ5.AL705r85cX1jcaxBGHK5k7XO/16ALyquxWNkviIeK8k= |
 
 # Body
-```JavaScript
-{
-    "username": string,
-    "password": string,
-    "deviceId": string,
-    "deviceType": string
-}
-```
-
-| Attribute     | Required        | Default value   | Example         | Description
-| ------------- | --------------- | --------------- | --------------- | -----------
-| username      | yes             |                 | john_doe        | Your unique username.
-| password      | yes             |                 | **********      | Choose a wise password.
-| deviceId      | no              |                 | 91239487239874  | A unique id for the requesting device.
-| deviceType    | yes             |                 | IOS             | Allowed values: IOS, ANDROID, UNKNOWN
+none
 
 ## Example
-_POST https://api.pegelalarm.at/api/login_
+* http://api.pegelalarm.at/api/station/1.1/list?countryCode=de&responseDetailLevel=high&requestdateFrom=31.03.2015T07:57:41%2B0200
+* http://api.pegelalarm.at/api/station/1.1/list?bBoxLat1=48.134920&bBoxLon1=14.060540&bBoxLat2=48.018661&bBoxLon2=14.300984
 
 # Response
-```
-{ 
-    "username": string,
-    "roles": [string],
-    "realms": [{
-        "path": string,
-        "name": string
-    }],
-    "apiKey": string
+```JavaScript
+{
+	"stations": [{ 
+		"name": string,
+		"commonid": string,
+		"country": string,
+		"stationName": string,
+   		"water": string,
+		"region": string,
+		"latitude": decimal,
+		"longitude": decimal,
+		"stationDetailUrl": string,
+		"positionKm": decimal,
+		"altitudeM": decimal,      
+		"defaultWarnValueCm": decimal,
+		"defaultWarnValueM3s": decimal,
+		"defaultAlarmValueCm": decimal,
+		"defaultAlarmValueM3s": decimal,
+		"data": [{
+			"type": string,
+			"value": decimal,
+			"requestDate": string,
+			"sourceDate": string,	
+			"modifierUrl": string
+		}]
+		"trend": integer,
+		"situation": integer,
+		"owner": string,
+		"visibility": string //PUBLIC, PRIVATE,
+		"modifierPriority": integer //(From 1.3.0)
+		"modifier": string //(From 1.3.0)
+	}]
 }
 ```
 
