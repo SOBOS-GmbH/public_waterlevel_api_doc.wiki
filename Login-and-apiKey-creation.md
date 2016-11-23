@@ -3,7 +3,7 @@ Use this service to log into the PegelAlarm system using a username and password
 # Request
 POST https://api.pegelalarm.at/api/login
 
-# Parameters
+# URL-Parameters
 none
 
 # Body
