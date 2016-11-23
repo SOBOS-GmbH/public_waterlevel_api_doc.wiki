@@ -24,6 +24,8 @@ GET http://api.pegelalarm.at/api/station/1.1/list
 | ------------- | --------------- |
 | X-AUTH-TOKEN  | NjQxZDBlZGUtODZiZi00ZDKmLWFiAjUtZjUyNGJmMWRiMmQ5.AL705r85cX1jcaxBGHK5k7XO/16ALyquxWNkviIeK8k= |
 
+If you don't have an authentication token yet, learn how [[Creating an authentication token]] works.
+
 # Body
 none
 
