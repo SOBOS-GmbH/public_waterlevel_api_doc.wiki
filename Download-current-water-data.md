@@ -4,7 +4,7 @@ Use this service to download current water height and/or water discharge from th
 GET http://api.pegelalarm.at/api/station/1.1/list
 
 # URL Parameters
-| Parameter     | Example(s)      | Description
+| Name          | Example(s)      | Description
 | ------------- | --------------- | -----------
 | countryCode   | AT              | An [[ISO 3166-1 alpha-2 country code|https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2]]
 | requestDateFrom | 31.03.2015T07:57:41%2B0200 | Filter data that has changed after this given time and date. **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
