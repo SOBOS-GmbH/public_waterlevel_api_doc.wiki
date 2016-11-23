@@ -41,11 +41,11 @@ _POST https://api.pegelalarm.at/api/login_
 }
 ```
 
-### Errors
+## Errors
 | Code          | Description     | 
 | ------------- | --------------- | 
 | 401           | Bad Credentials |
 
 
-Notes:
-* The apiKey is unique for every user. The server system creates it for you.
+# Notes:
+Store the apiKey on the client side. You will need it to create a authentication token which is needed for every single request to the PegelAlarm backend.
