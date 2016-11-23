@@ -4,8 +4,8 @@ The REST APIs provide programmatic access to read and write PegelAlarm data. Log
 
 # First steps
 * Authentication
-** Login and apiKey creation [Authentication](Authentication)
-** Creating an authentication token
+* * Login and apiKey creation [Authentication](Authentication)
+* * Creating an authentication token
 * Read water data
 * Upload water data
 
