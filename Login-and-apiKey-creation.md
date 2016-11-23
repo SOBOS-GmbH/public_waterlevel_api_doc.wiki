@@ -1,6 +1,6 @@
 Use this service to log into the PegelAlarm system using a username and password. If you don't have a username and password request it at office@sobos.at
 
-# Request: 
+# Request
 POST https://api.pegelalarm.at/api/login
 
 # Parameters
