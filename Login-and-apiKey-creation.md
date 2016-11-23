@@ -47,7 +47,7 @@ _POST https://api.pegelalarm.at/api/login_
 | realms        | yes             |                 | A list of realm objects.
 | realms.path   | no              | ?               | A realm path.
 | realms.name   | no              | admin           | A realm name.
-| apiKey        | no              |                 | A string to secure follow up API calls to the PegelAlarm backend. See notes below.
+| apiKey        | no              | 641d0ede-86bf-4d2f-cbf5-b213bf2fe2a9 | A string to secure follow-up API calls to the PegelAlarm backend. See notes below.
 
 
 ## Errors
