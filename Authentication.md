@@ -13,7 +13,7 @@ none
 {
     "username": string,
     "password": string,
-    "deviceId": [string],
+    "deviceId": string,
     "deviceType": string
 }
 ```
