@@ -1,14 +1,12 @@
-# Login and ApiKey creation
+Use this service to log into the PegelAlarm system using a username and password. If you don't have a username and password write us to office@sobos.at
 
-Logging in using a username and password. If you don't have a username and password write us to office@sobos.at
-
-## Request: 
+# Request: 
 POST https://api.pegelalarm.at/api/login
 
-## Parameters
+# Parameters
 none
 
-## Body
+# Body
 ```JavaScript
 {
     "username": string,
