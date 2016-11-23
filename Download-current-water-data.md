@@ -1,7 +1,7 @@
 Use this service to download current water height and/or water discharge from the PegelAlarm backend.
 
 # Request
-GET http://dev.pegelalarm.at/api/station/1.1/list
+GET http://api.pegelalarm.at/api/station/1.1/list
 
 # URL Parameters
 | Parameter     | Example(s)      | Description
