@@ -3,8 +3,8 @@ In order to request data from the PegelAlarm servers, you will have to pass a HT
 ## HTTP Request
 ```Java
 ...
-String authentication_token = SecurityService.generateAuthToken(apiKey, username);
-request.addHeader("X-AUTH-TOKEN", authentication_token);
+String authenticationToken = SecurityService.generateAuthToken(apiKey, username);
+request.addHeader("X-AUTH-TOKEN", authenticationToken);
 ...
 ```
 
