@@ -4,20 +4,20 @@ Use this service to download current water height and/or water discharge from th
 GET http://dev.pegelalarm.at/api/station/1.1/list
 
 # URL Parameters
-| Parameter     | Required        | Default value   | Example(s)      | Description
-| ------------- | --------------- | --------------- | --------------- | -----------
-| countryCode   | no              |                 | AT              | An [[ISO 3166-1 alpha-2 country code|https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2]]
-| requestDateFrom | no            |                 | 31.03.2015T07:57:41%2B0200 | Filter data that has changed after this given time and date. **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
-| commonid      | no              |                 | 205641-at       | A unique id for a measurement station.
-| q             | no              |                 | Donau           | Text search on the following fields: _stationName, water, region_
-| qWater        | no              |                 | Donau           | Text search on the following fields: _water_
-| qStationName  | no              |                 | Budapest        | Text search on the following fields: _stationName_
-| qRegion       | no              |                 | Bayern          | Text search on the following fields: _region_
-| qJunction     | no              | and             | [ and \| or ]    | Specific query options (qStationName, qWater, qRegion) can be used together and are combined using the qJunction parameter.
-| bBoxLon1      | no              |                 | 48.137222       | Bounding Box filter first point longitude
-| bBoxLat1      | no              |                 | 11.575556       | Bounding Box filter first point latitude
-| bBoxLon2      | no              |                 | 48.187462       | Bounding Box filter second point longitude
-| bBoxLat2      | no              |                 | 14.936143       | Bounding Box filter second point latitude
+| Parameter     | Example(s)      | Description
+| ------------- | --------------- | -----------
+| countryCode   | AT              | An [[ISO 3166-1 alpha-2 country code|https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2]]
+| requestDateFrom | 31.03.2015T07:57:41%2B0200 | Filter data that has changed after this given time and date. **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
+| commonid      | 205641-at       | A unique id for a measurement station.
+| q             | Donau           | Text search on the following fields: _stationName, water, region_
+| qWater        | Donau           | Text search on the following fields: _water_
+| qStationName  | Budapest        | Text search on the following fields: _stationName_
+| qRegion       | Bayern          | Text search on the following fields: _region_
+| qJunction     | [ and \| or ]    | Specific query options (qStationName, qWater, qRegion) can be used together and are combined using the qJunction parameter. Defaults to "and".
+| bBoxLon1      | 48.137222       | Bounding Box filter first point longitude
+| bBoxLat1      | 11.575556       | Bounding Box filter first point latitude
+| bBoxLon2      | 48.187462       | Bounding Box filter second point longitude
+| bBoxLat2      | 14.936143       | Bounding Box filter second point latitude
 
 # HTTP Headers
 | Header name   | Example         | 
