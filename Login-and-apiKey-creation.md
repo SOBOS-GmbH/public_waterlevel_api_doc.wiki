@@ -21,7 +21,7 @@ none
 | username      | yes             |                 | john_doe        | Your unique username.
 | password      | yes             |                 | **********      | Choose a wise password.
 | deviceId      | no              |                 | 91239487239874  | A unique id for the requesting device.
-| deviceType    | yes             |                 | IOS             | Allowed values: IOS, ANDROID, UNKNOWN
+| deviceType    | no              |                 | IOS             | Allowed values: IOS, ANDROID, UNKNOWN
 
 ## Example
 _POST https://api.pegelalarm.at/api/login_
