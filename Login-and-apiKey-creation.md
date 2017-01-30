@@ -28,8 +28,7 @@ _POST https://api.pegelalarm.at/api/login_
 ```JavaScript
 {
     "username": "johndoe",
-    "password": "honeypot",
-    "deviceType": "UNKNOWN"
+    "password": "honeypot"
 }
 ```
 
