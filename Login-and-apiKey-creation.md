@@ -18,8 +18,8 @@ none
 
 | Attribute     | Required        | Default value   | Example         | Description
 | ------------- | --------------- | --------------- | --------------- | -----------
-| username      | yes             |                 | john_doe        | Your unique username.
-| password      | yes             |                 | **********      | Choose a wise password.
+| username      | yes             |                 | john_doe        | Your given username.
+| password      | yes             |                 | **********      | Your given password.
 | deviceId      | no              |                 | 91239487239874  | A unique id for the requesting device.
 | deviceType    | no              |                 | IOS             | Allowed values: IOS, ANDROID, UNKNOWN
 
