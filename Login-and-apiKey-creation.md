@@ -6,7 +6,7 @@ POST https://api.pegelalarm.at/api/login
 # URL-Parameters
 none
 
-# Body
+# Request-Body
 ```JavaScript
 {
     "username": string,
@@ -22,6 +22,11 @@ none
 | password      | yes             |                 | **********      | Your given password.
 | deviceId      | no              |                 | 91239487239874  | A unique id for the requesting device.
 | deviceType    | no              |                 | IOS             | Allowed values: IOS, ANDROID, UNKNOWN
+
+# Request Headers
+Content-Type: application/json
+Accept: application/json
+Accept-Charset: utf-8
 
 ## Example
 _POST https://api.pegelalarm.at/api/login_
