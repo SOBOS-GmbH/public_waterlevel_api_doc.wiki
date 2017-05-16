@@ -15,7 +15,6 @@ request.addHeader("X-AUTH-TOKEN", authenticationToken);
 package com.yourpackage.name
 
 import android.util.Base64;
-import org.androidannotations.annotations.EBean;
 import java.security.InvalidKeyException;
 import java.security.NoSuchAlgorithmException;
 import javax.crypto.Mac;
