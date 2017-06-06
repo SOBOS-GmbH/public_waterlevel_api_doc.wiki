@@ -1,6 +1,6 @@
 Welcome to the public documentation of PegelAlarm services!
 
-The REST APIs provide programmatic access to read and write PegelAlarm data.
+The REST APIs provide programmatic access to read and write PegelAlarm data. For questions contact us at https://pegelalarm.com.
 
 # First steps
 1. Authentication
