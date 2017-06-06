@@ -1,4 +1,4 @@
-Use this service to download current water height and/or water discharge from the PegelAlarm backend.
+Use this service to download current water height and/or water discharge from the PegelAlarm backend. The format is described below. If you wish to download CSV-Files or WaterML 2.0, please contact us at office@sobos.at.
 
 # Request
 GET http://api.pegelalarm.at/api/station/1.1/list
