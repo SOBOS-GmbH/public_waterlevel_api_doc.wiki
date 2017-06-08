@@ -46,7 +46,7 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 | value         | your@mail.com   | Target to send the message to. Can be an email address or mobile number depending on what you choose in the field type.
 
 ### Example
-* https://dev.pegelalarm.at/api/region/1.0/aNiceRegionName/targets/edit
+* https://api.pegelalarm.at/api/region/1.0/aNiceRegionName/targets/edit
 
 ## Response
 ```JavaScript
@@ -80,7 +80,7 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 
 
 
-# List all your targets or a specific region
+# List all your targets of a specific region
 
 ## Request
 GET 
@@ -137,10 +137,16 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 
 
 
-# Delete a region
+# Delete target(s) from a region
 
 ## Request
-DELETE https://api.pegelalarm.at/api/region/1.0
+DELETE [https://api.pegelalarm.at/api/region/1.0/\<regionName\>/targets](https://api.pegelalarm.at/api/region/1.0/\<regionName\>/targets)
+
+# URL Parameters
+| Name          | Example(s)      | Description
+| ------------- | --------------- | -----------
+| regionName    | aNiceRegionName | The name of the region from which you want to delete targets.
+
 
 ## HTTP Headers
 | Header name   | Example         | 
@@ -151,23 +157,43 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 
 ## Body
 ```JavaScript
-{
-    "name": string
+{ 
+    "targets": 
+    [
+        {
+            "id" :        string
+        }
+    ]
 }
 ```
 
 ### Attributes
 | Name          | Example         | Description
 | ------------- | --------------- | ---------------
-| name          | YourPreviouslyGeneratedRegionName | The name of the region you want to delete.
+| id            | niceTargetId    | The id of a target you want to delete.
 
 ### Example
-* https://api.pegelalarm.at/api/region/1.0
+* https://api.pegelalarm.at/api/region/1.0/niceTargetId/targets
+
 
 ## Response
 ```JavaScript
-//NO PAYLOAD
+{ 
+    "targets": 
+    [
+        {
+            "id" :        string,
+            "status" :    string
+        }
+    ]
+}
 ```
+
+### Attributes
+| Name          | Example         | Description
+| ------------- | --------------- | ---------------
+| id            | niceTargetId    | The id of a target you wanted to delete.
+| status        |                 | Status code for the operation.
 
 ## Errors
 | Code          | Description    
