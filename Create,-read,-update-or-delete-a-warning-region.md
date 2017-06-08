@@ -1,6 +1,6 @@
 Use this service to create or modify a region for which you want to receive flood warning messages. 
 1. You have to create a region first and then 
-2. Add recipients (phone number or email-adresse) to this region.
+2. Add targets (=recipients f.e. phone number or email-address) to this region.
 
 **Tip:**
 To see which water measurement stations are in your given region, see the service [[Download current water data]] and use the parameters bBoxLon1, bBoxLat1, bBoxLon2 and bBoxLat2.
