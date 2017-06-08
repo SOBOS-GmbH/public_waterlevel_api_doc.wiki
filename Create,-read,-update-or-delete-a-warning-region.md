@@ -1,4 +1,9 @@
-Use this service to create or modify a region for which you want to receive flood warning messages. To see which water measurement stations are in your given region, see the service [[Download current water data]] and use the parameters bBoxLon1, bBoxLat1, bBoxLon2 and bBoxLat2.
+Use this service to create or modify a region for which you want to receive flood warning messages. 
+1. You have to create a region first and then 
+2. Add recipients (phone number or email-adresse) to this region.
+
+**Tip:**
+To see which water measurement stations are in your given region, see the service [[Download current water data]] and use the parameters bBoxLon1, bBoxLat1, bBoxLon2 and bBoxLat2.
 
 # Request
 PUT https://api.pegelalarm.at/api/region/1.0
