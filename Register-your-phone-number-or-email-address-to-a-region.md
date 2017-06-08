@@ -8,7 +8,7 @@ To see which water measurement stations are in your given region, see the servic
 # Create a new target or Update an existing target
 
 ## Request
-POST https://dev.pegelalarm.at/api/region/1.0/**\<regionName\>**/targets/edit
+POST https://dev.pegelalarm.at/api/region/1.0/\<regionName\>/targets/edit
 
 # URL Parameters
 | Name          | Example(s)      | Description
