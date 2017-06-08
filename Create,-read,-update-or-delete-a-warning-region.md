@@ -36,7 +36,7 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 ### Attributes
 | Name          | Example         | Description
 | ------------- | --------------- | ---------------
-| name          | aNiceRegionName | User specific name of the region. Eg "region1", "region2"
+| name          | aNiceRegionName | User specific name of the region.
 | latitude      | 48.134920       | 
 | longitude     | 14.060540       | 
 | infoDistanceM | 20000           | Distance for requesting water-level data (unit Meter). Can be ignored in most cases. 
@@ -51,6 +51,41 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 //NO PAYLOAD
 ```
 
+
+
+# Delete a region
+
+## Request
+DELETE https://api.pegelalarm.at/api/region/1.0
+
+## HTTP Headers
+| Header name   | Example         | 
+| ------------- | --------------- |
+| X-AUTH-TOKEN  | your_xauthtoken |
+
+If you don't have an authentication token yet, learn how [[Creating an authentication token]] works.
+
+## Body
+```JavaScript
+{
+    "name": string
+}
+```
+
+### Attributes
+| Name          | Example         | Description
+| ------------- | --------------- | ---------------
+| name          | YourPreviouslyGeneratedRegionName | The name of the region you want to delete.
+
+### Example
+* https://api.pegelalarm.at/api/region/1.0
+
+## Response
+```JavaScript
+//NO PAYLOAD
+```
+
 ## Errors
 | Code          | Description     | 
 | ------------- | --------------- | 
+| 700200	| Region not found
