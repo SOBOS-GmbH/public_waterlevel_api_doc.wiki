@@ -16,8 +16,8 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
     [
         { 
             "name": string, 
-            "longitude": numeric,
             "latitude": numeric,
+            "longitude": numeric,
             "infoDistanceM": numeric,
             "warningDistanceM": numeric   
         },
@@ -32,8 +32,8 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 | name          | aNiceRegionName | User specific name of the region. Eg "region1", "region2"
 | latitude      | 48.134920       | 
 | longitude     | 14.060540       | 
-| infoDistanceM | 20000           | Distance for requesting water-level data (unit Meter)
-| warningDistanceM | 10000        | Distance for automatic region warning messages
+| infoDistanceM | 20000           | Distance for requesting water-level data (unit Meter).
+| warningDistanceM | 10000        | Distance for automatic region warning messages (unit Meter).
 
 
 ## Example
