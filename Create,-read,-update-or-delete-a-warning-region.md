@@ -5,17 +5,19 @@ Use this service to create or modify a region for which you want to receive floo
 **Tip:**
 To see which water measurement stations are in your given region, see the service [[Download current water data]] and use the parameters bBoxLon1, bBoxLat1, bBoxLon2 and bBoxLat2.
 
-# Request
+# Create a region
+
+## Request
 PUT https://api.pegelalarm.at/api/region/1.0
 
-# HTTP Headers
+## HTTP Headers
 | Header name   | Example         | 
 | ------------- | --------------- |
 | X-AUTH-TOKEN  | your_xauthtoken |
 
 If you don't have an authentication token yet, learn how [[Creating an authentication token]] works.
 
-# Body
+## Body
 ```JavaScript
 { "userRegions":
     [
@@ -31,7 +33,7 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 }
 ```
 
-## Attributes
+### Attributes
 | Name          | Example         | Description
 | ------------- | --------------- | ---------------
 | name          | aNiceRegionName | User specific name of the region. Eg "region1", "region2"
@@ -41,10 +43,10 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 | warningDistanceM | 10000        | Distance for automatic region warning messages (unit Meter).
 
 
-## Example
+### Example
 * https://api.pegelalarm.at/api/region/1.0
 
-# Response
+## Response
 ```JavaScript
 //NO PAYLOAD
 ```
