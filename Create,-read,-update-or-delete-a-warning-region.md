@@ -5,6 +5,8 @@ Use this service to create or modify a region for which you want to receive floo
 **Tip:**
 To see which water measurement stations are in your given region, see the service [[Download current water data]] and use the parameters bBoxLon1, bBoxLat1, bBoxLon2 and bBoxLat2.
 
+
+
 # Create a region
 
 ## Request
@@ -86,6 +88,55 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 ```
 
 ## Errors
-| Code          | Description     | 
-| ------------- | --------------- | 
+| Code          | Description    
+| ------------- | --------------- 
 | 700200	| Region not found
+
+
+
+
+
+# Read all your regions
+
+## Request
+GET https://api.pegelalarm.at/api/region/1.0
+
+## HTTP Headers
+| Header name   | Example         | 
+| ------------- | --------------- |
+| X-AUTH-TOKEN  | your_xauthtoken |
+
+If you don't have an authentication token yet, learn how [[Creating an authentication token]] works.
+
+## Body
+```JavaScript
+//NO PAYLOAD
+```
+
+### Example
+* https://api.pegelalarm.at/api/region/1.0
+
+## Response
+```JavaScript
+{ "userRegions":
+    [
+        { 
+            "name": string, 
+            "latitude": numeric,
+            "longitude": numeric,
+            "infoDistanceM": numeric,
+            "warningDistanceM": numeric   
+        },
+        { ... }
+    ]
+}
+```
+
+### Attributes
+| Name          | Example         | Description
+| ------------- | --------------- | ---------------
+| name          | aNiceRegionName | User specific name of the region.
+| latitude      | 48.134920       | 
+| longitude     | 14.060540       | 
+| infoDistanceM | 20000           | Distance for requesting water-level data (unit Meter). Can be ignored in most cases. 
+| warningDistanceM | 10000        | Distance for automatic region warning messages (unit Meter).
