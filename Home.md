@@ -12,7 +12,7 @@ The REST APIs provide programmatic access to read and write PegelAlarm data. For
 3. Upload water data
   * Contact us
 4. Register for flood warning messages in a certain region
-  * [[Create, update or delete a warning region]]
+  * [[Create, read, update or delete a warning region]]
   * [[Register your phone number or email address]]
 
 
