@@ -28,7 +28,7 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
     "targets": 
     [
         {
-            "id" :        string,
+            "id" :        numeric,
             "type":       string,    
             "value":      string
         }
@@ -41,7 +41,7 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 ### Attributes
 | Name          | Example         | Description
 | ------------- | --------------- | ---------------
-| id            | aCoolTargetName | **OPTIONAL**: No id means insert action. Existing id means update of a previously created target.
+| id            | 23423411        | **OPTIONAL**: No id means insert action. Existing id means update of a previously created target.
 | type          | EMAIL           | Allowed values are SMS, EMAIL. Case sensitive!
 | value         | your@mail.com   | Target to send the message to. Can be an email address or mobile number depending on what you choose in the field type.
 
@@ -54,7 +54,7 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
     "targets":   
     [
         {
-            "id":     string,     
+            "id":     numeric,     
             "type":   string,     
             "value":  string,  
             "status": string
@@ -114,7 +114,7 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
     "targets":   
     [
         {
-            "id":     string,     
+            "id":     numeric,     
             "type":   string,     
             "value":  string
         }
@@ -161,7 +161,7 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
     "targets": 
     [
         {
-            "id" :        string
+            "id" :        numeric
         }
     ]
 }
@@ -170,7 +170,7 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 ### Attributes
 | Name          | Example         | Description
 | ------------- | --------------- | ---------------
-| id            | niceTargetId    | The id of a target you want to delete.
+| id            | 234341245       | The id of a target you want to delete.
 
 ### Example
 * https://api.pegelalarm.at/api/region/1.0/niceTargetId/targets
@@ -182,7 +182,7 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
     "targets": 
     [
         {
-            "id" :        string,
+            "id" :        numeric,
             "status" :    string
         }
     ]
@@ -192,7 +192,7 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 ### Attributes
 | Name          | Example         | Description
 | ------------- | --------------- | ---------------
-| id            | niceTargetId    | The id of a target you wanted to delete.
+| id            | 2342352353      | The id of a target you wanted to delete.
 | status        |                 | Status code for the operation.
 
 ## Errors
