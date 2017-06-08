@@ -37,7 +37,7 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 | name          | aNiceRegionName | User specific name of the region. Eg "region1", "region2"
 | latitude      | 48.134920       | 
 | longitude     | 14.060540       | 
-| infoDistanceM | 20000           | Distance for requesting water-level data (unit Meter).
+| infoDistanceM | 20000           | Distance for requesting water-level data (unit Meter). Can be ignored in most cases. 
 | warningDistanceM | 10000        | Distance for automatic region warning messages (unit Meter).
 
 
