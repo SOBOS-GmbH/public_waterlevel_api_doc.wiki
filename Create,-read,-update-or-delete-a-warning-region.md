@@ -43,7 +43,7 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 | name          | aNiceRegionName | User specific name of the region.
 | latitude      | 48.134920       | 
 | longitude     | 14.060540       | 
-| infoDistanceM | 20000           | Distance for requesting water-level data (unit Meter). Can be ignored in most cases. 
+| infoDistanceM | 20000           | OPTIONAL: Distance for requesting water-level data (unit Meter). Used for statistical reasons only. Can be ignored in most cases. 
 | warningDistanceM | 10000        | Distance for automatic region warning messages (unit Meter).
 
 
