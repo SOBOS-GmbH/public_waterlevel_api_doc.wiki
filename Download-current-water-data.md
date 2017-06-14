@@ -88,9 +88,20 @@ none
 | data.requestDate | no           | 23.11.2016T09:13:15+0100 | 
 | data.sourceDate  | no           | 23.11.2016T08:45:00+0100 | 
 | trend         | yes             | -10             | 
-| situation     | yes             | 10              | 
+| situation     | yes             | 10              | See description below
 | visibility    | no              | PUBLIC          | 
 
 ## Errors
 | Code          | Description     | 
 | ------------- | --------------- | 
+
+## situation 
+| Value         | Description           | Q       | Group     | Color 
+| ------------- | --------------------- | ------- | --------- |
+| -10           | Unter- oder Normalwasserstand	| JMNQT ≤ Q < MQ | Normal | Green
+| 10            | Normal- oder leicht erhöhter Wasserstand | MQ ≤ Q < HQ1 | Normal | Green 
+| 20            | Erhöhter Wasserstand  | MQ ≤ Q < HQ1  | Normal | Green
+| 30            | Wasserstand hat Warngrenze erreicht | HQ1 ≤ Q < HQ10 | Warn | Yellow 
+| 40            | Wasserstand verursacht ein regionales Hochwasser | HQ10 ≤ Q < HQ30 | Alert | Red
+| 50            | Wasserstand verursacht ein nationales Hochwasser | HQ30 ≤ Q < ...  | Alert | Red 
+| 100           | Unbekannter Wasserstand | ?     | ?         | Grey	
