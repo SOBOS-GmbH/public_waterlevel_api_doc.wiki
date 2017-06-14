@@ -91,13 +91,19 @@ none
 | situation     | yes             | 10              | See description below
 | visibility    | no              | PUBLIC          | 
 
-## Errors
-| Code          | Description     | 
-| ------------- | --------------- | 
+## trend
+| Code          | Description           
+| ------------- | ---------------------
+| -10           | Falling water height
+| 0             | Constant water height
+| 10            | Rising water height
+| 100           | Unknown water height
+
+
 
 ## situation 
-| Value         | Description           | Q       | Group     | Color 
-| ------------- | --------------------- | ------- | --------- |
+| Code          | Description           | Q       | Group     | Color 
+| ------------- | --------------------- | ------- | --------- | -----
 | -10           | Unter- oder Normalwasserstand	| JMNQT ≤ Q < MQ | Normal | Green
 | 10            | Normal- oder leicht erhöhter Wasserstand | MQ ≤ Q < HQ1 | Normal | Green 
 | 20            | Erhöhter Wasserstand  | MQ ≤ Q < HQ1  | Normal | Green
