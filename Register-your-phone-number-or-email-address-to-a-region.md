@@ -49,7 +49,7 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 ### Example
 * https://api.pegelalarm.at/api/region/1.0/aNiceRegionName/targets/edit
 
-## Permission-Roles
+### Permission-Roles
 | Allowed Authorities |
 | ------------------- |
 | ADMIN               |
@@ -116,7 +116,7 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 ### Example
 * https://api.pegelalarm.at/api/region/1.0/aNiceRegionName/targets
 
-## Permission-Roles
+### Permission-Roles
 | Allowed Authorities |
 | ------------------- |
 | ADMIN               |
@@ -190,7 +190,7 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 ### Example
 * https://api.pegelalarm.at/api/region/1.0/niceTargetId/targets
 
-## Permission-Roles
+### Permission-Roles
 | Allowed Authorities |
 | ------------------- |
 | ADMIN               |
