@@ -4,7 +4,7 @@ Use this service to register your phone number or email address to receive flood
 To see which water measurement stations are in your given region, see the service [[Download current water data]] and use the parameters bBoxLon1, bBoxLat1, bBoxLon2 and bBoxLat2.
 
 **Attention:**
-You need to have the permission role 'USER_REGION_EDITOR' for some or all of this page's services!
+You need to have the permission role 'USER_REGION_EDITOR' for some or all of this page's services! Contact us to get this role assigned.
 
 # Create a new or Update an existing target
 
