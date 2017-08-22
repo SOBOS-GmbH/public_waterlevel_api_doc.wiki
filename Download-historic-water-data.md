@@ -43,4 +43,4 @@ none
 | ------------- | --------------- | ---------------
 | history       |                 | An object holding multiple value and sourceDate objects.
 | value         | 79.4            | A value representing the requested measured value (in cm or m3/s).
-| sourceDate    | Deutschland     | A date and time representing when the value was measured.
+| sourceDate    | 29.03.2015T08:15:00+0200 | A date and time representing when the value was measured.
