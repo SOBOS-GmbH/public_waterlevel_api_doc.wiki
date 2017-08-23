@@ -2,7 +2,7 @@ Load historic water height and/or water discharge from the PegelAlarm backend. T
 
 # Request
 ```JavaScript
-GET http://api.pegelalarm.at/api/station/1.0/<<unit>>/<<commonId>>/history?<<Parameter(s)>>
+GET http://api.pegelalarm.at/api/station/1.1/<<unit>>/<<commonId>>/history?<<Parameter(s)>>
 ```
 
 # URL Parameters
@@ -24,9 +24,9 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 # Body
 none
 
-## Example
-* http://api.pegelalarm.at/api/station/1.0/height/205641-at/history?loadStartDate=29.03.2015T07:57:41%2B0200&loadEndDate=31.03.2015T07:57:41%2B0200
-* http://api.pegelalarm.at/api/station/1.0/flow/205641-at/history?loadStartDate=29.03.2015T07:57:41%2B0200&loadEndDate=31.03.2015T07:57:41%2B0200
+## Example-URL
+* http://api.pegelalarm.at/api/station/1.1/height/205641-at/history?loadStartDate=29.03.2015T07:57:41%2B0200&loadEndDate=31.03.2015T07:57:41%2B0200
+* http://api.pegelalarm.at/api/station/1.1/flow/205641-at/history?loadStartDate=29.03.2015T07:57:41%2B0200&loadEndDate=31.03.2015T07:57:41%2B0200
 
 # Response
 ```JavaScript
