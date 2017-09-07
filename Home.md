@@ -12,11 +12,11 @@ The PegelAlarm REST API provides programmatic access to read, write, ... PegelAl
   * [[Download current water data]]
   * [[Download historic water data]]
 
-2. Register for flood warning text messages (SMS) for a specific region
+2. Register for flood warning text messages (SMS, Email,..) for a specific region
   * [[Create, read, update or delete a warning region]]
   * [[Register your phone number or email address to a region]]
 
-2. Register for flood warning text messages (Push) for a specific station
+2. Register for flood warning text messages (Push, Webhook,..) for a specific station
   * To be documented 
 
 # Advanced 
