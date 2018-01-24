@@ -7,7 +7,7 @@ GET http://api.pegelalarm.at/api/station/1.1/list
 | Name          | Example(s)      | Description
 | ------------- | --------------- | -----------
 | countryCode   | AT              | An [[ISO 3166-1 alpha-2 country code|https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2]]
-| requestDateFrom | 31.03.2015T07:57:41%2B0200 | Filter data that has changed after this given time and date. **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
+| requestDateFrom | 31.03.2015T07:57:41%2B0200 | Deliver only data that has changed after this given time and date. **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
 | commonid      | 205641-at       | A unique id for a measurement station.
 | q             | Donau           | Text search on the following fields: _stationName, water, region_
 | qWater        | Donau           | Text search on the following fields: _water_
