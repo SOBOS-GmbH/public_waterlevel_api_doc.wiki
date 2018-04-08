@@ -3,7 +3,7 @@ Use this service to download current water height and/or water discharge from th
 # Request
 GET http://api.pegelalarm.at/api/station/1.1/list
 
-# URL Parameters
+# URL Parameters / Filters
 | Name          | Example(s)      | Description
 | ------------- | --------------- | -----------
 | countryCode   | AT              | An [[ISO 3166-1 alpha-2 country code|https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2]]
@@ -65,7 +65,7 @@ none
 }
 ```
 
-## Attributes
+## Response attribute description
 | Name          | Optional        | Example         | Description
 | ------------- | --------------- | --------------- | -----------
 | name          | no              | Krems / Kremsmünster / at | The unique name for this station.
