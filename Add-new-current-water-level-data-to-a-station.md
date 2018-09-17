@@ -24,7 +24,7 @@ PUT http://api.pegelalarm.at/api/station/import/1.0/{{stationId}}/values
 # Attribute explanation
 | Name          | Example(s)      | Mandatory | Description
 | ------------- | --------------- | --------- | -----------
-| value         | 92.1            | yes       | A unique id for your measurement station.
+| value         | 92.1            | yes       | The measured value - either a water height or water flow.
 | type          | height or flow  | yes       | Is your value a height or a flow value?
 | unit          | cm or m3s       | yes       | Is your unit cm or m3s?
 | sourceDate    | 11.02.1982T03:43:29+01:00 | yes | When was your value measured? Format: dd.MM.yyyyThh:mm:ssT
