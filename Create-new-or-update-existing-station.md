@@ -52,10 +52,10 @@ PUT http://api.pegelalarm.at/api/station/import/1.0
 | region        | Bayern          | yes       | Name of the region around. You decide ;-)
 | latitude      | 48.928372       | yes       | 
 | longitude     | 13.929212       | yes       |
-| positionKm    | 48.928372       | no        | Number of kilometres from/to the origin of this water-body
-| altitudeM     | 13.929212       | no        | 
-| owner         | 48.928372       | no        |Your name
-| ownerUrl      | 13.929212       | no        | Your website
+| positionKm    | 204.1           | no        | Number of kilometres from/to the origin of this water-body
+| altitudeM     | 365             | no        | 
+| owner         | John Doe        | no        | Your name
+| ownerUrl      | http://...      | no        | Your website
 | manufacturer  | ACME            | no        | The manufacturer of the measurement station.
 | manufacturerUrl | http://...    | no        | 
 | webcamUrl     | http://...      | no        | 
