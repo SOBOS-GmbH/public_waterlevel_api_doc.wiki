@@ -8,13 +8,13 @@ PUT http://api.pegelalarm.at/api/station/import/1.0
 ```JavaScript
 { 
     "stations" :[{
-        "commonid": string,   //Mandatory
-        "countryiso": string, //Mandatory, example: at, de
-        "stationName": string,    //Mandatory
-        "water": string, //Mandatory
-        "region": string, //Mandatory
-        "latitude": double,   //Mandatory
-        "longitude": double, //Mandatory
+        "commonid": string,   
+        "countryiso": string, 
+        "stationName": string,
+        "water": string, 
+        "region": string,
+        "latitude": double,
+        "longitude": double,
         "positionKm": double,
         "altitudeM": double,
         "owner": string,
@@ -23,20 +23,20 @@ PUT http://api.pegelalarm.at/api/station/import/1.0
         "manufacturerUrl": string,
         "webcamUrl": string,
         "defaultHeightWarnValue": {
-            "value": double, //Mandatory
-            "unit": string // Mandatory: ["cm"]
+            "value": double,
+            "unit": string 
         },
         "defaultFlowWarnValue": {
-            "value": double, //Mandatory
-            "unit": string // Mandatory: ["m3s"]
+            "value": double,
+            "unit": string 
         },
         "defaultHeightAlarmValue": {
-            "value": double, //Mandatory
-            "unit": string // Mandatory: ["cm"]
+            "value": double,
+            "unit": string 
         },
         "defaultFlowAlarmValue": {
-            "value": double, //Mandatory
-            "unit": string // Mandatory: ["m3s"]
+            "value": double,
+            "unit": string
         }
     }]
 }
