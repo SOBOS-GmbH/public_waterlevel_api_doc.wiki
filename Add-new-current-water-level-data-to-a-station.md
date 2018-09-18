@@ -7,7 +7,7 @@ PUT http://api.pegelalarm.at/api/station/import/1.0/{{unique_station_id}}/values
 # URL placeholder
 | Name          | Example(s)      | Mandatory | Description
 | ------------- | --------------- | --------- | -----------
-| {{unique_station_id}} | 9272729 | yes       | a unique station_id
+| unique_station_id | 9272729 | yes       | a unique station_id
 
 # Request body
 ```JavaScript
@@ -27,7 +27,7 @@ PUT http://api.pegelalarm.at/api/station/import/1.0/{{unique_station_id}}/values
 | value         | 92.1            | yes       | The measured value - either a water height or water flow.
 | type          | height or flow  | yes       | Is your value a height or a flow value?
 | unit          | cm or m3s       | yes       | Is your unit cm or m3s?
-| sourceDate    | 11.02.1982T03:43:29+01:00 | yes | When was your value measured? Format: dd.MM.yyyyThh:mm:ssT
+| sourceDate    | 2018-09-18T19:25:13.012+01:00 | yes | When was your value measured? Format: yyyy-MM-dd'T'HH:mm:ss.SSSZ
 
 # HTTP Headers
 | Header name   | Example         | 
@@ -38,5 +38,10 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 
 # Response
 ```JavaScript
-?
+{
+    "status": {
+        "code": 200
+    },
+    "payload": {}
+}
 ```
