@@ -45,7 +45,7 @@ PUT http://api.pegelalarm.at/api/station/import/1.0
 # Attribute explanation
 | Name          | Example(s)      | Mandatory | Description
 | ------------- | --------------- | --------- | -----------
-| unique_station_id| 205641-at       | yes       | A unique id for a measurement station.
+| unique_station_id| 205641-at       | yes       | A unique id for a measurement station. Equals the common_id. Must not contain white space characters!
 | countryiso    | at              | yes       | A lower-case [[ISO 3166-1 alpha-2 country code|https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2]]
 | stationName   | Budapest        | yes       | Name of the station, city or village near
 | water         | Donau           | yes       | Name of the water-body
