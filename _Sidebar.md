@@ -1,1 +1,1 @@
-Get your free test-account via office@sobos.at
+Get your free test-account at office@sobos.at
