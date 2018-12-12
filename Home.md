@@ -22,5 +22,6 @@ The PegelAlarm REST API provides programmatic access to read, write, ... PegelAl
   * [[Add new current water level data to a station]]
 
 # Embed PegelAlarm widgets into your website
-1. [Embed now](https://github.com/SOBOS-GmbH/pegelalarm_public_paw_doc/wiki)
+1. Lists, charts and images
+  * [Embed now](https://github.com/SOBOS-GmbH/pegelalarm_public_paw_doc/wiki)
 
