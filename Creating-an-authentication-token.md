@@ -56,7 +56,7 @@ def generateAuthToken(apiKey, username):
     hmacString = createHMAC(username, apiKey)
     
     apiKeyByteArr = apiKey.encode("utf-8")
-    apiKeyEncodedBase64ByteArr = base64.b64encode(apiKeyByteArr)        # encode byte array as base64 byte array
+    apiKeyEncodedBase64ByteArr = base64.b64encode(apiKeyByteArr)  
     apiKeyEncodedBase64String = apiKeyEncodedBase64ByteArr.decode()
     
     return apiKeyEncodedBase64String + "." + hmacString
@@ -65,8 +65,8 @@ def createHMAC(message, secret):
     dig = hmac.new(secret.encode("utf-8"), 
                msg=message.encode("utf-8"), 
                digestmod=hashlib.sha256).digest()
-    hmacEncodedBase64ByteArr = base64.b64encode(dig)        # encode byte array as base64 byte array
-    hmacString = hmacEncodedBase64ByteArr.decode()   # convert byte array to string
+    hmacEncodedBase64ByteArr = base64.b64encode(dig) 
+    hmacString = hmacEncodedBase64ByteArr.decode()   
     return hmacString
 
     
