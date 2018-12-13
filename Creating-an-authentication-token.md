@@ -5,7 +5,7 @@ In order to request data from the PegelAlarm servers, you will have to pass your
 ## HTTP Request (Java)
 ```Java
 ...
-String authenticationToken = SecurityService.generateAuthToken(apiKey, username);      // see class below
+String authenticationToken = SecurityService.generateAuthToken(apiKey, username); // see class below
 request.addHeader("X-AUTH-TOKEN", authenticationToken);
 ...
 ```
@@ -26,6 +26,7 @@ public class SecurityService {
 
     private static final java.lang.String HMAC_ALGO = "HmacSHA256";
 
+    // This is the relevant function:
     public static String generateAuthToken(String apiKey, String username) {
         StringBuilder tokenBuilder = new StringBuilder();
         byte[] hash = createHMAC(username, apiKey);
