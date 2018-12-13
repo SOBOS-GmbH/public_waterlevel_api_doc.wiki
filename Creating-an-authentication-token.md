@@ -70,8 +70,8 @@ def createHMAC(message, secret):
     return hmacString
 
     
-username = "23degree34w"
-apiKey = "470349ad-ae82-4322-9332-66009a53a794"
+username = "<<your_username>>"
+apiKey = "<<something like 63239ad-ac82-4122-9872-63009a53b329"
 
 authenticationToken = generateAuthToken(apiKey, username)
 ```
