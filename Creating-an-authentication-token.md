@@ -76,4 +76,5 @@ apiKey = "<<something like 63239ad-ac82-4122-9872-63009a53b329"
 authenticationToken = generateAuthToken(apiKey, username)
 ```
 
+### Other languages
 To see more examples of creating base64 hashes using HMAC SHA256 in different languages see this page https://www.jokecamp.com/blog/examples-of-creating-base64-hashes-using-hmac-sha256-in-different-languages/
