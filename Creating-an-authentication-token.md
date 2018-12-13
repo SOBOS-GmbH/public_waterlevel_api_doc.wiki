@@ -25,27 +25,18 @@ import javax.crypto.spec.SecretKeySpec;
 
 public class SecurityService {
 
-    private static final java.lang.String HMAC_ALGO = "HmacSHA256";
-
-    // This is the relevant function:
     public static String generateAuthToken(String apiKey, String username) {
-        StringBuilder tokenBuilder = new StringBuilder();
-        byte[] hash = createHMAC(username, apiKey);
-
-        String str=Base64.encodeToString(apiKey.getBytes(), Base64.NO_WRAP);
-        tokenBuilder.append(str);
-        tokenBuilder.append(".");
-        tokenBuilder.append(Base64.encodeToString(hash, Base64.NO_WRAP));
-
-        return tokenBuilder.toString();
+        String apiKeyEncodedBase64 = Base64.encodeToString(apiKey.getBytes(), Base64.NO_WRAP);
+        String hmacEncodedBase64 = Base64.encodeToString(createHMAC(username, apiKey), Base64.NO_WRAP);
+        return apiKeyEncodedBase64 + "." + hmacEncodedBase64;
     }
 
-    private static byte[] createHMAC(String username, String apiKey){
-        Mac hmac;
+    private static byte[] createHMAC(String message, String secret){
         try {
-            hmac = Mac.getInstance(HMAC_ALGO);
-            hmac.init(new SecretKeySpec(apiKey.getBytes(), HMAC_ALGO));
-            return hmac.doFinal(username.getBytes());
+            final String HMAC_ALGO = "HmacSHA256";
+            Mac hmac = Mac.getInstance(HMAC_ALGO);
+            hmac.init(new SecretKeySpec(secret.getBytes(), HMAC_ALGO));
+            return hmac.doFinal(message.getBytes());
         } catch (NoSuchAlgorithmException | InvalidKeyException e) {
             e.printStackTrace();
         }
@@ -56,9 +47,33 @@ public class SecurityService {
 
 ### Python
 
+```Python
+import hmac
+import hashlib
+import base64
 
+def generateAuthToken(apiKey, username):
+    hmacString = createHMAC(username, apiKey)
+    
+    apiKeyByteArr = apiKey.encode("utf-8")
+    apiKeyEncodedBase64ByteArr = base64.b64encode(apiKeyByteArr)        # encode byte array as base64 byte array
+    apiKeyEncodedBase64String = apiKeyEncodedBase64ByteArr.decode()
+    
+    return apiKeyEncodedBase64String + "." + hmacString
+    
+def createHMAC(message, secret):                     
+    dig = hmac.new(secret.encode("utf-8"), 
+               msg=message.encode("utf-8"), 
+               digestmod=hashlib.sha256).digest()
+    hmacEncodedBase64ByteArr = base64.b64encode(dig)        # encode byte array as base64 byte array
+    hmacString = hmacEncodedBase64ByteArr.decode()   # convert byte array to string
+    return hmacString
 
-### JavaScript
-TBD
+    
+username = "23degree34w"
+apiKey = "470349ad-ae82-4322-9332-66009a53a794"
 
+authenticationToken = generateAuthToken(apiKey, username)
+```
 
+To see more examples of creating base64 hashes using HMAC SHA256 in different languages see this page https://www.jokecamp.com/blog/examples-of-creating-base64-hashes-using-hmac-sha256-in-different-languages/
