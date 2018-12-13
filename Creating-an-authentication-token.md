@@ -3,7 +3,7 @@ In order to request data from the PegelAlarm servers, you will have to pass your
 ## HTTP Request (Java)
 ```Java
 ...
-String authenticationToken = SecurityService.generateAuthToken(apiKey, username);
+String authenticationToken = SecurityService.generateAuthToken(apiKey, username);      // see class below
 request.addHeader("X-AUTH-TOKEN", authenticationToken);
 ...
 ```
@@ -50,8 +50,9 @@ public class SecurityService {
 }
 ```
 
-### iOS
-TBD
+### Python
+
+
 
 ### JavaScript
 TBD
