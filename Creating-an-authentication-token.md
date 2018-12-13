@@ -1,4 +1,6 @@
-In order to request data from the PegelAlarm servers, you will have to pass your authentication token by adding a HTTP-Header named 'X-AUTH-TOKEN'. **Attention:** The authentication token is not your apiKey. See the following code example(s) on how to calculate your authentication token based on your **username** and **apiKey**. See our [[Login and apiKey creation]] page for a How-To use a Base64-HMAC256 algorithm.
+In order to request data from the PegelAlarm servers, you will have to pass your personal authentication token as HTTP-Header named 'X-AUTH-TOKEN'. This page describes how to calculate that authentication token based on your API-key. See our [[Login and apiKey creation]] page to learn how to receive the API-key.
+
+**Attention:** The authentication token is not your apiKey.
  
 ## HTTP Request (Java)
 ```Java
