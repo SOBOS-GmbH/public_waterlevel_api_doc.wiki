@@ -9,8 +9,8 @@ The PegelAlarm REST API provides programmatic access to read, write, ... PegelAl
 
 # Often used
 1. Download water data
-  * [[Download current water data]]
-  * [[Download historic water data]]
+  * [[Download current water data]] of one or more stations
+  * [[Download historic water data]] of one station
 
 2. Register for flood warning text messages (SMS, Email,..) for a specific region
   * [[Create, read, update or delete a warning region]]
