@@ -44,8 +44,12 @@ public class SecurityService {
     }
 }
 ```
+
 ```Java
-generateAuthToken("apiKey", "someUsername");
+String username = "<<your_username>>"
+String apiKey = "<<something like 63239ad-ac82-4122-9872-63009a53b329"
+
+String authenticationToken = generateAuthToken(apiKey, username);
 ```
 
 ### Python
