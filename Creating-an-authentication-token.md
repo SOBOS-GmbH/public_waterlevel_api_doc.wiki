@@ -44,6 +44,9 @@ public class SecurityService {
     }
 }
 ```
+```Java
+generateAuthToken("apiKey", "someUsername");
+```
 
 ### Python
 
