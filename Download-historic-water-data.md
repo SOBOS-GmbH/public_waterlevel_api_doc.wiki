@@ -12,7 +12,7 @@ GET http://api.pegelalarm.at/api/station/1.1/<<unit>>/<<commonId>>/history?<<Par
 | commonid      | 205641-at       | A unique id for a measurement station.
 | loadStartDate | 01.09.2014T20:39:13%2B0200 | Timestamp from where the requested history starts **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
 | loadEndDate   | 01.10.2014T20:39:13%2B0200 | Timestamp at where the requested history ends **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
-| granularity   | raw             | data aggregation mode
+| granularity   | raw, hour, day, month, year  | data aggregation mode
 
 # HTTP Headers
 | Header name   | Example         | 
