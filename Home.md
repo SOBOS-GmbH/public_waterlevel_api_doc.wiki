@@ -25,3 +25,11 @@ The PegelAlarm REST API provides programmatic access to read, write, ... PegelAl
 1. Lists, charts and images
   * [Embed now](https://github.com/SOBOS-GmbH/pegelalarm_public_paw_doc/wiki)
 
+# Pricing
+Data retrieval is free for the time of software development and integration work. After that, our prices depend on
+* your pricing strategy and
+* the number of users you provide PegelAlarm data to and
+* the data request frequency.
+
+
+
