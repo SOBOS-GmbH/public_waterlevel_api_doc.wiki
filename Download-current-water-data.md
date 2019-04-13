@@ -107,7 +107,7 @@ none
 | -10           | Unter- oder Normalwasserstand	| JMNQT ≤ Q < MQ | Normal | Green 
 | 10            | Normal- oder leicht erhöhter Wasserstand | MQ ≤ Q < HQ1 | Normal | Green 
 | 20            | Erhöhter Wasserstand  | MQ ≤ Q < HQ1  | Normal | Green
-| 30            | Wasserstand hat Warngrenze erreicht | HQ1 ≤ Q < HQ10 | Warn | Yellow 
+| 30            | Wasserstand hat Warngrenze erreicht | HQ1 ≤ Q < HQ10 | Warning | Yellow 
 | 40            | Wasserstand verursacht ein regionales Hochwasser | HQ10 ≤ Q < HQ30 | Alert | Red
 | 50            | Wasserstand verursacht ein nationales Hochwasser | HQ30 ≤ Q < ...  | Alert | Red 
 | 100           | Unknown situation | ?     | ?         | Blue	
