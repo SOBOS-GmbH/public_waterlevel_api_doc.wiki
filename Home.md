@@ -20,8 +20,8 @@ The PegelAlarm REST API provides programmatic access to read, write, ... PegelAl
 # Provide your data to PegelAlarm
 1. Use our REST-API to push data directly to our backend servers
   * [[Create new or update existing station]]
-  * [[Add new current water level data for a station]]
-  * [[Add new water level forecast data for a station]]
+  * [[Add new current water level data to a station]]
+  * [[Add new water level forecast data to a station]]
 
 # Embed PegelAlarm widgets into your website
 1. Lists, charts and images
