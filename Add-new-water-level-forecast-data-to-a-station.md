@@ -7,8 +7,8 @@ PUT http://api.pegelalarm.at/api/station/import/1.0/{{unit}}/{{commonid}}/foreca
 # URL placeholder
 | Name          | Example(s)      | Mandatory | Description
 | ------------- | --------------- | --------- | -----------
-| commonid      | 9272729-at      | yes       | The station's unique ID.
 | unit | 9272729-at      | yes       | 	The provided unit. Use 'height' to provide water height in centimeter and 'flow' to provide water discharge in cubic metre per second.
+| commonid      | 9272729-at      | yes       | The station's unique ID.
 
 # Request body
 ```JavaScript
