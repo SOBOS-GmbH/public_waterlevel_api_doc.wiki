@@ -13,11 +13,11 @@ PUT http://api.pegelalarm.at/api/station/import/1.0/{{unit}}/{{commonid}}/foreca
 # Request body
 ```JavaScript
 {
-	"creationDate": "2020-06-21 12:34:56",
+	"creationDate": "date and time",
 	"certainty": "integer 0-100",
 	"forecast": [{
 		"value": "double",
-		"sourceDate": "string"
+		"sourceDate": "date and time"
 	}]
 }
 ```
