@@ -2,7 +2,7 @@ Use this service to add a time series of predicted water levels of a measuring s
 The format is described below. If you have trouble committing data, please contact us at office@sobos.at.
 
 # Request
-PUT http://api.pegelalarm.at/api/station/import/1.0/<<unit>>/{{commonid}}/forecast
+PUT http://api.pegelalarm.at/api/station/import/1.0/{{unit}}/{{commonid}}/forecast
 
 # URL placeholder
 | Name          | Example(s)      | Mandatory | Description
