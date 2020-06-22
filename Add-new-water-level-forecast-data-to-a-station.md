@@ -25,7 +25,7 @@ PUT http://api.pegelalarm.at/api/station/import/1.0/{{unit}}/{{commonid}}/foreca
 # Attribute explanation
 | Name          | Example(s)      | Mandatory | Description
 | ------------- | --------------- | --------- | -----------
-| creation_time | 2018-09-17T18:27:36.345+01:00  | yes       | When was your forecast created? Format: yyyy-MM-dd'T'HH:mm:ss.SSSZ
+| creationDate | 2018-09-17T18:27:36.345+01:00  | yes       | When was your forecast created? Format: yyyy-MM-dd'T'HH:mm:ss.SSSZ
 | certainty     | 50              | yes       | A value between 0 and 100 that gives an indication of how certain the given values will actually appear.
 | value         | 92.1            | yes       | The measured value - either a water height or water flow.
 | sourceDate    | 2018-09-18T19:25:13.012+01:00 | yes | When was your value measured? Format: yyyy-MM-dd'T'HH:mm:ss.SSSZ
