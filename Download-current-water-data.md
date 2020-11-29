@@ -1,7 +1,7 @@
 Use this service to download current water height and/or water discharge from the PegelAlarm backend. The format is described below. If you wish to download CSV-Files or WaterML 2.0, please contact us at office@sobos.at.
 
 # Request
-GET http://api.pegelalarm.at/api/station/1.1/list
+GET https://api.pegelalarm.at/api/station/1.1/list
 
 # URL Parameters / Filters
 | Name          | Example(s)      | Description
@@ -30,8 +30,8 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 none
 
 ## Example
-* http://api.pegelalarm.at/api/station/1.1/list?countryCode=de&responseDetailLevel=high&requestdateFrom=31.03.2015T07:57:41%2B0200
-* http://api.pegelalarm.at/api/station/1.1/list?bBoxLat1=48.134920&bBoxLon1=14.060540&bBoxLat2=48.018661&bBoxLon2=14.300984
+* https://api.pegelalarm.at/api/station/1.1/list?countryCode=de&responseDetailLevel=high&requestdateFrom=31.03.2015T07:57:41%2B0200
+* https://api.pegelalarm.at/api/station/1.1/list?bBoxLat1=48.134920&bBoxLon1=14.060540&bBoxLat2=48.018661&bBoxLon2=14.300984
 
 # Response
 ```JavaScript
