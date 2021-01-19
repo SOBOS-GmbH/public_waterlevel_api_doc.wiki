@@ -1,14 +1,14 @@
 Use this service to register your phone number or email address to receive flood warning messages for a specific station (gauge). A warning message is sent as soon as a station's waterlevel or discharge exceeds your given threshold. Thresholds can monitor either upper- or lower- bounds.
 
 **Tip:**
-We use common-IDs to identify stations. To find out your station's commonid, use 
-- our website at http://earlyfloodalert.com, click on the station and then on 'Share' to see commonid within the presented links.
-- our API-service [[Download current water data]] and use the search parameters like _**qWater**_ and/or _**qStationName**_
+We use common-IDs to identify stations. To find out your given station's commonid, use 
+- our website at http://earlyfloodalert.com, click on the station and then on 'Share' to see the _**commonid**_ within the presented links or
+- our API-service [[Download current water data]] and use the search parameters like _**qWater**_ and/or _**qStationName**_.
 
 # Register for a flood warning at a specific station
 
 ## Request
-POST [https://api.pegelalarm.at/api/uset/1.0/subscription/manage)](https://api.pegelalarm.at/api/uset/1.0/subscription/manage)
+POST [https://api.pegelalarm.at/api/uset/1.0/subscription/manage](https://api.pegelalarm.at/api/uset/1.0/subscription/manage)
 
 ## HTTP Headers
 | Header name   | Example         | 
@@ -46,8 +46,8 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 | daily         | true            | Set this flag to "true" if you want to receive a daily mail with the current waterlevel and discharge value no matter if the threshold is reached or not.
 | billingEmail  | your@mail.com   | This is where we will send the bill for this service to. Set this to "office@sobos.at" if you are a business customer of us. Billing will the be handled through your username.
 | type          | EMAIL           | Allowed values are "SMS" and "EMAIL".
-| value         | your@mail.com   | Target to send the message to. Can be an email address or a phone number depending on what you chose in the field type.
-| active        | true            | Defines if this target is active or not. If this field is set to false, the target will be removed.
+| value         | your@mail.com   | Target to send the message to. Can be an email address or a phone number depending on what you chose in the field type. For phone numbers always use a country-prefix with a leading "+" e.g. "+43".
+| active        | true            | Defines whether this target should be active or not. If this field is set to false, the target will be deleted.
 
 ### Permission-Roles
 | Allowed Authorities |
@@ -56,14 +56,9 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 
 ## Response code
 | Code   | Description |
-| 200100 | New subscription, thresholds created
-| 200200 | Existing subscription, thresholds updated (old removed, new created)
-| 200300 | Existing subscription, thresholds removed (old removed, no new created)
-| 600400 | Can't create flow threshold due to no current flow value available
-| 600500 | Can't create height threshold due to no current height value available
-
-## Response body
-No response body is provided.
-
-
-
+| -------------------- |
+| 200100 | New subscription, thresholds created |
+| 200200 | Existing subscription, thresholds updated (old removed, new created) |
+| 200300 | Existing subscription, thresholds removed (old removed, no new created) |
+| 600400 | Can't create flow threshold due to no current flow value available |
+| 600500 | Can't create height threshold due to no current height value available |
