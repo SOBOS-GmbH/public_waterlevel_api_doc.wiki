@@ -1,11 +1,18 @@
 Load historic water height and/or water discharge from the PegelAlarm backend. The format is described below. If you wish to download CSV-Files or WaterML 2.0, please contact us at office@sobos.at.
 
 # Request
+
+## Method
 ```JavaScript
-GET http://api.pegelalarm.at/api/station/1.1/<<unit>>/<<commonId>>/history?<<Parameter(s)>>
+GET
 ```
 
-# URL Parameters
+## URL
+```JavaScript
+http://api.pegelalarm.at/api/station/1.1/<<unit>>/<<commonId>>/history?<<Parameter(s)>>
+```
+
+## URL Parameters
 | Name          | Example(s)      | Description
 | ------------- | --------------- | -----------
 | unit          | height          | The requested unit. Use 'height' to receive water height in centimeter and 'flow' to receive water discharge in cubic metre per second.
@@ -14,17 +21,17 @@ GET http://api.pegelalarm.at/api/station/1.1/<<unit>>/<<commonId>>/history?<<Par
 | loadEndDate   | 01.10.2014T20:39:13%2B0200 | Timestamp at where the requested history ends **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
 | granularity   | raw, hour, day, month, year  | data aggregation mode. Raw data is only available for the most recent 3 months. If you want to access older data, use hour, day, month or year.
 
-# HTTP Headers
+## HTTP Headers
 | Header name   | Example         | 
 | ------------- | --------------- |
 | X-AUTH-TOKEN  | wildcharactersappear |
 
 If you don't have an authentication token yet, learn how [[Creating an authentication token]] works.
 
-# Body
+## Body
 none
 
-## Example-URL
+## Examples
 * http://api.pegelalarm.at/api/station/1.1/height/205641-at/history?loadStartDate=29.03.2015T07:57:41%2B0200&loadEndDate=31.03.2015T07:57:41%2B0200
 * http://api.pegelalarm.at/api/station/1.1/flow/205641-at/history?loadStartDate=29.03.2015T07:57:41%2B0200&loadEndDate=31.03.2015T07:57:41%2B0200
 
