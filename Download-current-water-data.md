@@ -1,11 +1,18 @@
 Use this service to download current water height and/or water discharge from the PegelAlarm backend. The format is described below. If you wish to download CSV-Files or WaterML 2.0, please contact us at office@sobos.at.
 
 # Request
+
+## Method
 ```JavaScript
-GET https://api.pegelalarm.at/api/station/1.1/list
+GET 
 ```
 
-# URL Parameters / Filters
+## URL
+```JavaScript
+https://api.pegelalarm.at/api/station/1.1/list
+```
+
+## URL Parameters / Filters
 | Name          | Example(s)      | Description
 | ------------- | --------------- | -----------
 | countryCode   | AT              | An [[ISO 3166-1 alpha-2 country code|https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2]]
@@ -21,14 +28,14 @@ GET https://api.pegelalarm.at/api/station/1.1/list
 | bBoxLon2      | 48.187462       | Bounding Box filter second point longitude
 | bBoxLat2      | 14.936143       | Bounding Box filter second point latitude
 
-# HTTP Headers
+## HTTP Headers
 | Header name   | Example         | 
 | ------------- | --------------- |
 | X-AUTH-TOKEN  | wildcharactersappear |
 
 If you don't have an authentication token yet, learn how [[Creating an authentication token]] works.
 
-# Body
+## Body
 none
 
 ## Example
@@ -36,6 +43,8 @@ none
 * https://api.pegelalarm.at/api/station/1.1/list?bBoxLat1=48.134920&bBoxLon1=14.060540&bBoxLat2=48.018661&bBoxLon2=14.300984
 
 # Response
+
+## Body
 ```JavaScript
 {
 	"stations": [{ 
@@ -67,7 +76,7 @@ none
 }
 ```
 
-## Response attribute description
+## Attribute description
 | Name          | Optional        | Example         | Description
 | ------------- | --------------- | --------------- | -----------
 | name          | no              | Krems / Kremsmünster / at | The unique name for this station.
