@@ -9,7 +9,7 @@ The PegelAlarm REST API provides programmatic access to read, write, ... PegelAl
 
 # Often used
 1. Download water data
-  * [[Search station(s) and download current water data]] of one or more stations
+  * Search station(s) and [[Download current water data]] of one or more stations
   * [[Download historic water data]] of one station
   * [[Download predicted water data]] of one station
 
