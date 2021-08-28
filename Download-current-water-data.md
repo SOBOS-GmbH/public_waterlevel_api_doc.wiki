@@ -27,7 +27,7 @@ https://api.pegelalarm.at/api/station/1.1/list
 | bBoxLat1      | 11.575556       | Bounding Box filter first point latitude
 | bBoxLon2      | 48.187462       | Bounding Box filter second point longitude
 | bBoxLat2      | 14.936143       | Bounding Box filter second point latitude
-| stationType   | surfacewater    | "", "surfacewater" or "groundwater"
+| stationType   | surfacewater    | Describes if the given station is measures waterlevels of a surfacewater or groundwater.
 
 ## HTTP Headers
 | Header name   | Example         | 
