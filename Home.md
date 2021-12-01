@@ -23,7 +23,7 @@ The PegelAlarm REST API provides programmatic access to read, write, ... PegelAl
 4. Register for flood warnings (SMS, Email,..) for a specific **station**
   * DocInProgress
 
-# Provide your data to PegelAlarm
+# Provide your gauge- and waterlevel data to PegelAlarm
 1. Use our REST-API to push data directly to our backend servers
   * [[Create new or update existing station]]
   * [[Add new current water level data to a station]]
