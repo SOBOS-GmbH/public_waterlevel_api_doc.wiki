@@ -1,5 +1,8 @@
 Load historic water height and/or water discharge from the PegelAlarm backend. The format is described below. If you wish to download CSV-Files or WaterML 2.0, please contact us at office@sobos.at.
 
+Try a free and anonymous demo version of this service [[Anonymously download historic water data]].
+
+
 # Request
 
 ## Method
