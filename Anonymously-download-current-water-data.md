@@ -1,0 +1,128 @@
+Without login: Use this service to search for one or more stations and download their current water height / discharge values from the PegelAlarm backend. The format is described below. If you wish to download CSV-Files or WaterML 2.0, please contact us at office@sobos.at.
+
+
+# Request
+
+## Method
+```JavaScript
+GET 
+```
+
+## URL
+```JavaScript
+https://api.pegelalarm.at/api/station/1.1/list
+```
+
+## URL Parameters / Filters
+| Name          | Example(s)      | Description
+| ------------- | --------------- | -----------
+| countryCode   | AT              | An [[ISO 3166-1 alpha-2 country code|https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2]]
+| requestdateFrom | 31.03.2015T07:57:41%2B0200 | Deliver only data that has changed after this given time and date. **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
+| commonid      | 205641-at       | A unique id for a measurement station.
+| q             | Donau           | Text search on the following fields: _stationName, water, region_
+| qWater        | Donau           | Text search on the following fields: _water_
+| qStationName  | Budapest        | Text search on the following fields: _stationName_
+| qRegion       | Bayern          | Text search on the following fields: _region_
+| qJunction     | [ and \| or ]   | Specific query options (qStationName, qWater, qRegion) can be used together and are combined using the qJunction parameter. Defaults to "and".
+| bBoxLon1      | 48.137222       | Bounding Box filter first point longitude
+| bBoxLat1      | 11.575556       | Bounding Box filter first point latitude
+| bBoxLon2      | 48.187462       | Bounding Box filter second point longitude
+| bBoxLat2      | 14.936143       | Bounding Box filter second point latitude
+| stationType   | surfacewater    | Describes if the given station is measures waterlevels of a surfacewater or groundwater.
+
+## HTTP Headers
+| Header name   | Example         | 
+| ------------- | --------------- |
+| X-AUTH-TOKEN  | wildcharactersappear |
+
+If you don't have an authentication token yet, learn how [[Creating an authentication token]] works.
+
+## Body
+none
+
+## Example
+* https://api.pegelalarm.at/api/station/1.1/list?countryCode=de&responseDetailLevel=high&requestdateFrom=31.03.2015T07:57:41%2B0200
+* https://api.pegelalarm.at/api/station/1.1/list?bBoxLat1=48.134920&bBoxLon1=14.060540&bBoxLat2=48.018661&bBoxLon2=14.300984
+
+# Response
+
+## Body
+```JavaScript
+{
+	"stations": [{ 
+		"name": string,
+		"commonid": string,
+		"country": string,
+		"stationName": string,
+   		"water": string,
+		"region": string,
+		"latitude": decimal,
+		"longitude": decimal,
+		"stationDetailUrl": string,
+		"positionKm": decimal,
+		"altitudeM": decimal,      
+		"defaultWarnValueCm": decimal,
+		"defaultWarnValueM3s": decimal,
+		"defaultAlarmValueCm": decimal,
+		"defaultAlarmValueM3s": decimal,
+		"data": [{
+			"type": string,
+			"value": decimal,
+			"requestDate": string,
+			"sourceDate": string,	
+			"modifierUrl": string
+		}]
+		"trend": integer,
+		"situation": integer
+		"stationType": string
+	}]
+}
+```
+
+## Attribute description
+| Name          | Optional        | Example         | Description
+| ------------- | --------------- | --------------- | -----------
+| name          | no              | Krems / Kremsmünster / at | The unique name for this station.
+| commonid      | no              | 205641-at       | The unique id of this measurement station.
+| country       | no              | Deutschland     | 
+| stationName   | no              | Kremsmünster    | 
+| water         | no              | Krems           | 
+| region        | yes             | Bayern          |  
+| latitude      | yes             | 48.134920       | 
+| longitude     | yes             | 14.060540       | 
+| positionKm    | yes             | 17.2            | 
+| altitudeM     | yes             | 345.0           | Distance above sea level
+| defaultWarnValueCm | yes        | 170.0           | 
+| defaultWarnValueM3s | yes       | 22.3            | 
+| defaultAlarmValueCm | yes       | 190.0           | 
+| defaultAlarmValueM3s | yes      | 30.5            | 
+| data          | yes             |                 | 
+| data.type     | no              | [height in cm\|flow in m3s] | 
+| data.value    | no              | 240.5           | 
+| data.requestDate | no           | 23.11.2016T09:13:15+0100 | 
+| data.sourceDate  | no           | 23.11.2016T08:45:00+0100 | 
+| trend         | yes             | -10             | 
+| situation     | yes             | 10              | See description below
+| visibility    | no              | PUBLIC          | 
+| stationType   | yes             | ""              | Allowed values: "" (empty list), "surfacewater", "groundwater" or "surfacewater,groundwater" etc. Empty = no filter
+
+## trend
+| Code          | Description           | Short text
+| ------------- | --------------------- | ----------
+| -10           | Falling water height  | Falling
+| 0             | Constant water height | Constant
+| 10            | Rising water height   | Rising
+| 100           | Unknown water height  | Unknown
+
+
+
+## situation 
+| Code          | Description           | Q       | Group     | Color
+| ------------- | --------------------- | ------- | --------- | -----
+| -10           | Unter- oder Normalwasserstand	| JMNQT ≤ Q < MQ | Normal | Green 
+| 10            | Normal- oder leicht erhöhter Wasserstand | MQ ≤ Q < HQ1 | Normal | Green 
+| 20            | Erhöhter Wasserstand  | MQ ≤ Q < HQ1  | Normal | Green
+| 30            | Wasserstand hat Warngrenze erreicht | HQ1 ≤ Q < HQ10 | Warning | Yellow 
+| 40            | Wasserstand verursacht ein regionales Hochwasser | HQ10 ≤ Q < HQ30 | Alert | Red
+| 50            | Wasserstand verursacht ein nationales Hochwasser | HQ30 ≤ Q < ...  | Alert | Red 
+| 100           | Unknown situation |      |          | Blue	
