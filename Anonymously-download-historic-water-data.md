@@ -12,7 +12,7 @@ GET
 
 ## URL
 ```JavaScript
-http://api.pegelalarm.at/api/station/1.1/<<unit>>/<<commonId>>/history?<<Parameter(s)>>
+http://api.pegelalarm.at/api/station/1.0/a/deas2021/<<unit>>/<<commonId>>/history?<<Parameter(s)>>
 ```
 
 ## URL Parameters
@@ -24,19 +24,12 @@ http://api.pegelalarm.at/api/station/1.1/<<unit>>/<<commonId>>/history?<<Paramet
 | loadEndDate   | 01.10.2014T20:39:13%2B0200 | Timestamp at where the requested history ends **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
 | granularity   | raw, hour, day, month, year  | data aggregation mode. Raw data is only available for the most recent 3 months. If you want to access older data, use hour, day, month or year.
 
-## HTTP Headers
-| Header name   | Example         | 
-| ------------- | --------------- |
-| X-AUTH-TOKEN  | wildcharactersappear |
-
-If you don't have an authentication token yet, learn how [[Creating an authentication token]] works.
 
 ## Body
 none
 
 ## Examples
-* http://api.pegelalarm.at/api/station/1.1/height/205641-at/history?loadStartDate=29.03.2015T07:57:41%2B0200&loadEndDate=31.03.2015T07:57:41%2B0200
-* http://api.pegelalarm.at/api/station/1.1/flow/205641-at/history?loadStartDate=29.03.2015T07:57:41%2B0200&loadEndDate=31.03.2015T07:57:41%2B0200
+http://api.pegelalarm.at/api/station/1.0/a/deas2021/height/210245-at/history?granularity=hour&loadStartDate=01.09.2020T20:39:13%2B0200&loadEndDate=04.09.2020T20:39:13%2B0200
 
 # Response
 
