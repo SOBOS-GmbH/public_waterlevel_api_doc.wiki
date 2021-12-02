@@ -28,7 +28,7 @@ http://api.pegelalarm.at/api/station/1.0/a/deas2021/<<unit>>/<<commonId>>/histor
 ## Body
 none
 
-## Examples
+## Example
 http://api.pegelalarm.at/api/station/1.0/a/deas2021/height/210245-at/history?granularity=hour&loadStartDate=01.09.2020T20:39:13%2B0200&loadEndDate=04.09.2020T20:39:13%2B0200
 
 # Response
