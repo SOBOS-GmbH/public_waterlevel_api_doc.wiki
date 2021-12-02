@@ -1,5 +1,6 @@
 Without login: Use this service to search for one or more stations and download their current water height / discharge values from the PegelAlarm backend. The format is described below. If you wish to download CSV-Files or WaterML 2.0, please contact us at office@sobos.at.
 
+To use the fully featured version of this service use [[Download current water data]].
 
 # Request
 
@@ -10,7 +11,7 @@ GET
 
 ## URL
 ```JavaScript
-https://api.pegelalarm.at/api/station/1.1/list
+https://api.pegelalarm.at/api/station/1.0/a/deas2021/list
 ```
 
 ## URL Parameters / Filters
@@ -20,29 +21,12 @@ https://api.pegelalarm.at/api/station/1.1/list
 | requestdateFrom | 31.03.2015T07:57:41%2B0200 | Deliver only data that has changed after this given time and date. **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
 | commonid      | 205641-at       | A unique id for a measurement station.
 | q             | Donau           | Text search on the following fields: _stationName, water, region_
-| qWater        | Donau           | Text search on the following fields: _water_
-| qStationName  | Budapest        | Text search on the following fields: _stationName_
-| qRegion       | Bayern          | Text search on the following fields: _region_
-| qJunction     | [ and \| or ]   | Specific query options (qStationName, qWater, qRegion) can be used together and are combined using the qJunction parameter. Defaults to "and".
-| bBoxLon1      | 48.137222       | Bounding Box filter first point longitude
-| bBoxLat1      | 11.575556       | Bounding Box filter first point latitude
-| bBoxLon2      | 48.187462       | Bounding Box filter second point longitude
-| bBoxLat2      | 14.936143       | Bounding Box filter second point latitude
-| stationType   | surfacewater    | Describes if the given station is measures waterlevels of a surfacewater or groundwater.
-
-## HTTP Headers
-| Header name   | Example         | 
-| ------------- | --------------- |
-| X-AUTH-TOKEN  | wildcharactersappear |
-
-If you don't have an authentication token yet, learn how [[Creating an authentication token]] works.
 
 ## Body
 none
 
 ## Example
-* https://api.pegelalarm.at/api/station/1.1/list?countryCode=de&responseDetailLevel=high&requestdateFrom=31.03.2015T07:57:41%2B0200
-* https://api.pegelalarm.at/api/station/1.1/list?bBoxLat1=48.134920&bBoxLon1=14.060540&bBoxLat2=48.018661&bBoxLon2=14.300984
+* https://api.pegelalarm.at/api/station/1.0/a/deas2021/list?countryCode=at
 
 # Response
 
