@@ -18,7 +18,7 @@ http://api.pegelalarm.at/api/station/1.1/<<unit>>/<<commonId>>/history?<<Paramet
 ## URL Parameters
 | Name          | Example(s)      | Description
 | ------------- | --------------- | -----------
-| unit          | height          | The requested unit. Use 'height' to receive water height in centimeter and 'flow' to receive water discharge in cubic metre per second.
+| unit          | 'height' or 'flow' | The requested unit. Use 'height' to receive water height in centimeter and 'flow' to receive water discharge in cubic metre per second.
 | commonid      | 205641-at       | A unique id for a measurement station.
 | loadStartDate | 01.09.2014T20:39:13%2B0200 | Timestamp from where the requested history starts **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
 | loadEndDate   | 01.10.2014T20:39:13%2B0200 | Timestamp at where the requested history ends **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
