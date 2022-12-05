@@ -107,6 +107,7 @@ none
 | visibility    | no              | PUBLIC          | 
 | stationType   | yes             | ""              | Allowed values: "" (empty list), "surfacewater", "groundwater" or "surfacewater,groundwater" etc. Empty = no filter
 
+
 ## trend
 | Code          | Description           | Short text
 | ------------- | --------------------- | ----------
@@ -114,7 +115,6 @@ none
 | 0             | Constant water height | Constant
 | 10            | Rising water height   | Rising
 | 100           | Unknown water height  | Unknown
-
 
 
 ## situation 
@@ -127,3 +127,5 @@ none
 | 40            | Wasserstand verursacht ein regionales Hochwasser | HQ10 ≤ Q < HQ30 | Alert | Red
 | 50            | Wasserstand verursacht ein nationales Hochwasser | HQ30 ≤ Q < ...  | Alert | Red 
 | 100           | Unknown situation |      |          | Blue	
+
+**_Note_**: We freely provide our map marker icons for all combinations of **trend **and **situation** in our [pegelalarm-mapicons](https://github.com/SOBOS-GmbH/pegelalarm-mapicons) Github-repo.
