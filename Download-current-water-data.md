@@ -72,10 +72,14 @@ none
 			"requestDate": string,
 			"sourceDate": string,	
 			"modifierUrl": string
-		}]
+		}],
 		"trend": integer,
-		"situation": integer
-		"stationType": string
+		"situation": integer,
+		"stationType": string,
+                "style": {
+                  "color": string,    // "green", "yellow", "red", "blue", "gray"
+                  "state": string     // "rising", "falling", "constant", "unknown"
+                }
 	}]
 }
 ```
