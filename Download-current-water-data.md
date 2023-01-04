@@ -77,8 +77,8 @@ none
 		"situation": integer,
 		"stationType": string,
                 "style": {
-                  "color": string,    // "green", "yellow", "red", "blue", "gray"
-                  "state": string     // "rising", "falling", "constant", "unknown"
+                        "color": string,    // "green", "yellow", "red", "blue", "gray"
+                        "state": string     // "rising", "falling", "constant", "unknown"
                 }
 	}]
 }
