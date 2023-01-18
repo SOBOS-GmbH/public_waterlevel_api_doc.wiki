@@ -25,10 +25,10 @@ https://api.pegelalarm.at/api/station/1.1/list
 | qStationName  | Budapest        | Text search on the following fields: _stationName_
 | qRegion       | Bayern          | Text search on the following fields: _region_
 | qJunction     | [ and \| or ]   | Specific query options (qStationName, qWater, qRegion) can be used together and are combined using the qJunction parameter. Defaults to "and".
-| bBoxLon1      | 48.137222       | Bounding Box filter first point longitude
-| bBoxLat1      | 11.575556       | Bounding Box filter first point latitude
-| bBoxLon2      | 48.187462       | Bounding Box filter second point longitude
-| bBoxLat2      | 14.936143       | Bounding Box filter second point latitude
+| bBoxLon1      | 48.137222       | Bounding Box filter NorthEast point longitude
+| bBoxLat1      | 11.575556       | Bounding Box filter NorthEast point latitude
+| bBoxLon2      | 48.187462       | Bounding Box filter SouthWest point longitude
+| bBoxLat2      | 14.936143       | Bounding Box filter SouthWest point latitude
 | stationType   | surfacewater    | Describes if the given station is measures waterlevels of a surfacewater or groundwater.
 
 ## HTTP Headers
