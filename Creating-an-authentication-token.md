@@ -13,10 +13,48 @@ httpRequest.addHeader("X-AUTH-TOKEN", authenticationToken);
 
 ## Calculation of an authentication token
 
-### Java / Android
+### Plain Java (tested on javac 17.0.5)
 ```Java
-package com.yourpackage.name
+import java.util.Base64;
+import java.security.InvalidKeyException;
+import java.security.NoSuchAlgorithmException;
+import javax.crypto.Mac;
+import javax.crypto.spec.SecretKeySpec;
 
+
+public class SecurityService {
+
+    public static String generateAuthToken(String apiKey, String username) {
+        String apiKeyEncodedBase64 = Base64.getEncoder().encodeToString(apiKey.getBytes());
+        String hmacEncodedBase64 = Base64.getEncoder().encodeToString(createHMAC(username, apiKey));
+        return apiKeyEncodedBase64 + "." + hmacEncodedBase64;
+    }
+
+    private static byte[] createHMAC(String message, String secret){
+        try {
+            final String HMAC_ALGO = "HmacSHA256";
+            Mac hmac = Mac.getInstance(HMAC_ALGO);
+            hmac.init(new SecretKeySpec(secret.getBytes(), HMAC_ALGO));
+            return hmac.doFinal(message.getBytes());
+        } catch (NoSuchAlgorithmException | InvalidKeyException e) {
+            e.printStackTrace();
+        }
+        return null;
+    }
+	
+	
+    public static void main(String[] args) {		
+        String username = "your_username";
+        String apiKey = "your_apikey_from_login_request";
+
+        String authenticationToken = generateAuthToken(apiKey, username);
+        System.out.println("AuthToken: " + authenticationToken);		
+    }
+}
+```
+
+### Android Java
+```Java
 import android.util.Base64;
 import java.security.InvalidKeyException;
 import java.security.NoSuchAlgorithmException;
@@ -42,15 +80,18 @@ public class SecurityService {
         }
         return null;
     }
+
+
+    public static void main(String[] args) {		
+        String username = "your_username";
+	String apiKey = "your_apikey_from_login_request";
+
+	String authenticationToken = generateAuthToken(apiKey, username);
+	System.out.println("AuthToken: " + authenticationToken);		
+    }
 }
 ```
 
-```Java
-String username = "<<your_username>>";
-String apiKey = "<<something like 63239ad-ac82-4122-9872-63009a53b329";
-
-String authenticationToken = generateAuthToken(apiKey, username);
-```
 
 ### Python
 
