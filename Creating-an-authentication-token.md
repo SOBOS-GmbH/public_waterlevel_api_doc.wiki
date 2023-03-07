@@ -11,7 +11,7 @@ httpRequest.addHeader("X-AUTH-TOKEN", authenticationToken);
 ...
 ```
 
-## Calculation of an authentication-token
+## Calculate your authentication-token
 
 You can use one of the following implementations to calculate an authentication-token in different programming languages. In order to verify if your code is working correctly, please use the following test-credentials and the test-authentication-token compare it against yours.
 
