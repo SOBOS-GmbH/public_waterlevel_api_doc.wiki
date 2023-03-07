@@ -11,7 +11,18 @@ httpRequest.addHeader("X-AUTH-TOKEN", authenticationToken);
 ...
 ```
 
-## Calculation of an authentication token
+## Calculation of an authentication-token
+
+You can use one of the following implementations to calculate an authentication-token in different programming languages. In order to verify if your code is working correctly, please use the following test-credentials and the test-authentication-token compare it against yours.
+
+**Test input**
+test_username = 'john_doe'
+test_apikey = '2478ef3d-9c43-4331-b2cb-b2301d7d4a37'
+
+**Test output**
+test_authentication_token = 'MjQ3OGVmM2QtOWM0My00MzMxLWIyY2ItYjIzMDFkN2Q0YTM3.lhknysjALdjyz2NM7ZUAM/2uZVVF28U1P8ajVSuZ4KI='
+
+This test authentication token is just to verify your token-generation code. It is not working when used against our API.
 
 ### Plain Java (tested on OpenJDK 17.0.5)
 ```Java
