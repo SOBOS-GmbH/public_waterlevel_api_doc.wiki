@@ -13,7 +13,7 @@ httpRequest.addHeader("X-AUTH-TOKEN", authenticationToken);
 
 ## Calculation of an authentication token
 
-### Plain Java (tested on javac 17.0.5)
+### Plain Java (tested on OpenJDK 17.0.5)
 ```Java
 import java.util.Base64;
 import java.security.InvalidKeyException;
