@@ -1,4 +1,4 @@
-Load historic water height and/or water discharge from the PegelAlarm backend. The format is described below. If you wish to download CSV-Files or WaterML 2.0, please contact us at office@sobos.at.
+This service is for testing purposes without login/authentication. It allows access to 2 stations (Rhein/Bonn, 2710080-de; Krems/Kremsmünster, 205641-at) only: Load historic water height and/or water discharge from the PegelAlarm backend. The format is described below. If you wish to download CSV-Files or WaterML 2.0, please contact us at office@sobos.at.
 
 To use the fully featured version of this service use [[Download historic water data]].
 
@@ -12,7 +12,7 @@ GET
 
 ## URL
 ```JavaScript
-http://api.pegelalarm.at/api/station/1.0/a/deas2021/<<unit>>/<<commonId>>/history?<<Parameter(s)>>
+http://api.pegelalarm.at/api/station/1.0/a/test_evaluation/<<unit>>/<<commonId>>/history?<<Parameter(s)>>
 ```
 
 ## URL Parameters
@@ -29,7 +29,7 @@ http://api.pegelalarm.at/api/station/1.0/a/deas2021/<<unit>>/<<commonId>>/histor
 none
 
 ## Example
-http://api.pegelalarm.at/api/station/1.0/a/deas2021/height/210245-at/history?granularity=hour&loadStartDate=01.09.2020T20:39:13%2B0200&loadEndDate=04.09.2020T20:39:13%2B0200
+http://api.pegelalarm.at/api/station/1.0/a/test_evaluation/height/210245-at/history?granularity=hour&loadStartDate=01.09.2020T20:39:13%2B0200&loadEndDate=04.09.2020T20:39:13%2B0200
 
 # Response
 
