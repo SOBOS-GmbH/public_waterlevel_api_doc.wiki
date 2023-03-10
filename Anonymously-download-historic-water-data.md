@@ -12,7 +12,7 @@ GET
 
 ## URL
 ```JavaScript
-http://api.pegelalarm.at/api/station/1.0/a/test_evaluation/<<unit>>/<<commonId>>/history?<<Parameter(s)>>
+http:s//api.pegelalarm.at/api/station/1.0/a/test_evaluation/<<unit>>/<<commonId>>/history?<<Parameter(s)>>
 ```
 
 ## URL Parameters
@@ -29,7 +29,7 @@ http://api.pegelalarm.at/api/station/1.0/a/test_evaluation/<<unit>>/<<commonId>>
 none
 
 ## Example
-http://api.pegelalarm.at/api/station/1.0/a/test_evaluation/height/210245-at/history?granularity=hour&loadStartDate=01.09.2020T20:39:13%2B0200&loadEndDate=04.09.2020T20:39:13%2B0200
+https://api.pegelalarm.at/api/station/1.0/a/test_evaluation/height/205641-at/history?granularity=hour&loadStartDate=01.01.2023T20:39:13%2B0200&loadEndDate=04.01.2023T20:39:13%2B0200
 
 # Response
 
