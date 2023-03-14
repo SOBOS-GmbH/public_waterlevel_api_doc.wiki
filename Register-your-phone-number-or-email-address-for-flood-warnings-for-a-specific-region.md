@@ -1,4 +1,4 @@
-Use this service to register your phone number or email address to receive flood warning messages for a given circular region. This action is being referred to as **"adding a target to a region"**. A warning message is sent to a target as soon as a water measurement station in a [[previously defined region|Create, read, update or delete a warning region]] gets into status "yellow" or "red".
+Use this service to register your phone number, email address or Callback-URL to receive flood warning messages for a given circular region. This action is being referred to as **"adding a target to a region"**. A warning message is sent to a target as soon as a water measurement station in a [[previously defined region|Create, read, update or delete a warning region]] gets into status "yellow" or "red".
 
 **Tip:**
 To see which water measurement stations are in your given region, see the service [[Download current water data]] and use the parameters bBoxLon1, bBoxLat1, bBoxLon2 and bBoxLat2.
