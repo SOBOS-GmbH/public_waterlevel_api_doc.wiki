@@ -1,6 +1,6 @@
 Use this service to create or modify a region for which you want to receive flood warning messages. To do so:
 1. You have to create a region first (described on this page) and then 
-2. [[Register your phone number or email address to a region]].
+2. [[Register your phone number or email address for flood warnings for a specific region]].
 
 A warning message is sent if a station's status turn yellow or red!
 
