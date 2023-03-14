@@ -1,4 +1,4 @@
-Use this service to register your phone number, email address or Callback-URL to receive flood warning messages for a specific station (gauge). A warning message is sent, as soon as a station's waterlevel or discharge exceeds your given threshold. Thresholds can monitor either upper- or lower- bounds.
+Use this service to register a phone number, email address or Callback-URL to receive flood warning messages for a specific station (gauge). A warning message is sent, as soon as a station's waterlevel or discharge exceeds your given threshold. Thresholds can monitor either upper- or lower- bounds.
 
 # Register for a flood warning at a specific station
 
