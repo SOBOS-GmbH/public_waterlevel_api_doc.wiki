@@ -12,12 +12,13 @@ GET
 
 ## URL
 ```JavaScript
-http:s//api.pegelalarm.at/api/station/1.0/a/test_evaluation/<<unit>>/<<commonId>>/history?<<Parameter(s)>>
+http:s//api.pegelalarm.at/api/station/1.0/a/<<mnemonic>>/<<unit>>/<<commonId>>/history?<<Parameter(s)>>
 ```
 
 ## URL Parameters
 | Name          | Example(s)      | Description
 | ------------- | --------------- | -----------
+| mnemonic      | test_evaluation | Use this mnemonic for testing.
 | unit          | height          | The requested unit. Use 'height' to receive water height in centimeter and 'flow' to receive water discharge in cubic metre per second.
 | commonid      | 205641-at       | A unique id for a measurement station.
 | loadStartDate | 01.09.2014T20:39:13%2B0200 | Timestamp from where the requested history starts **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
