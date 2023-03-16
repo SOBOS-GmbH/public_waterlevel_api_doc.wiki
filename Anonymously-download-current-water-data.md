@@ -11,12 +11,15 @@ GET
 
 ## URL
 ```JavaScript
-https://api.pegelalarm.at/api/station/1.0/a/test_evaluation/list
+https://api.pegelalarm.at/api/station/1.0/a/<<mnemonic>>/list
 ```
+
+Example value for Mnemonic: test_evaluation
 
 ## URL Parameters / Filters
 | Name          | Example(s)      | Description
 | ------------- | --------------- | -----------
+| mnemonic      | test_evaluation | Use this mnemonic for testing.
 | countryCode   | AT              | An [[ISO 3166-1 alpha-2 country code|https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2]]
 | requestdateFrom | 31.03.2015T07:57:41%2B0200 | Deliver only data that has changed after this given time and date. **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
 | commonid      | empty, "205641-at" or "2710080-de" | A unique id for a measurement station. Only the two given example values can be used.
