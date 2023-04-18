@@ -124,13 +124,13 @@ none
 ## situation 
 | Code          | Description           | Q       | Group     | Color
 | ------------- | --------------------- | ------- | --------- | -----
-| -10           | Unter- oder Normalwasserstand	| JMNQT ≤ Q < MQ | Normal | Green 
-| 10            | Normal- oder leicht erhöhter Wasserstand | MQ ≤ Q < HQ1 | Normal | Green 
-| 20            | Erhöhter Wasserstand  | MQ ≤ Q < HQ1  | Normal | Green
-| 30            | Wasserstand hat Warngrenze erreicht | HQ1 ≤ Q < HQ10 | Warning | Yellow 
-| 40            | Wasserstand verursacht ein regionales Hochwasser | HQ10 ≤ Q < HQ30 | Alert | Red
-| 50            | Wasserstand verursacht ein nationales Hochwasser | HQ30 ≤ Q < ...  | Alert | Red 
+| -10           | Low or normal waterlevel | JMNQT ≤ Q < MQ | Normal | Green 
+| 10            | Normal or above normal waterlevel | MQ ≤ Q < HQ1 | Normal | Green 
+| 20            | Above normal waterlevel | MQ ≤ Q < HQ1  | Normal | Green
+| 30            | Waterlevel reached first critical level | HQ1 ≤ Q < HQ10 | Warning | Yellow 
+| 40            | Waterlevel causes regional floodings | HQ10 ≤ Q < HQ30 | Alert | Red
+| 50            | Waterlevel causes national floodings | HQ30 ≤ Q < ...  | Alert | Red 
 | 100           | Unknown situation |      |          | Blue	
-| ?             | Data out of date  |      |          | Gray
+|               | Data out of date  |      |          | Gray
 
 **_Note_**: We freely provide our map marker icons for all combinations of **trend **and **situation** in our [pegelalarm-mapicons](https://github.com/SOBOS-GmbH/pegelalarm-mapicons) Github-repo.
