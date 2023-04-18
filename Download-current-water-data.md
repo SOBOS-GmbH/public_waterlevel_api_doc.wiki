@@ -131,5 +131,6 @@ none
 | 40            | Wasserstand verursacht ein regionales Hochwasser | HQ10 ≤ Q < HQ30 | Alert | Red
 | 50            | Wasserstand verursacht ein nationales Hochwasser | HQ30 ≤ Q < ...  | Alert | Red 
 | 100           | Unknown situation |      |          | Blue	
+| ?             | Data out of date  |      |          | Gray
 
 **_Note_**: We freely provide our map marker icons for all combinations of **trend **and **situation** in our [pegelalarm-mapicons](https://github.com/SOBOS-GmbH/pegelalarm-mapicons) Github-repo.
