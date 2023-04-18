@@ -2,7 +2,6 @@ This service is for testing purposes without login/authentication. It allows acc
 
 To use the fully featured version of this service use [[Download historic water data]].
 
-
 # Request
 
 ## Method
@@ -34,19 +33,4 @@ https://api.pegelalarm.at/api/station/1.0/a/test_evaluation/height/205641-at/his
 
 # Response
 
-## Body
-```JavaScript
-{
-    "history": [{
-        "value": integer
-        "sourceDate": string
-    }]
-}
-```
-
-## Attributes
-| Name          | Example         | Description
-| ------------- | --------------- | ---------------
-| history       |                 | An object holding multiple value and sourceDate objects.
-| value         | 79.4            | A value representing the requested measured value (in cm or m3/s).
-| sourceDate    | 29.03.2015T08:15:00+0200 | A date and time representing when the value was measured.
+See [[Download historic water data]] for all details about the response from the API.
