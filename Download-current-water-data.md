@@ -70,8 +70,7 @@ none
 			"type": string,
 			"value": decimal,
 			"requestDate": string,
-			"sourceDate": string,	
-			"modifierUrl": string
+			"sourceDate": string
 		}],
 		"trend": integer,
 		"situation": integer,
