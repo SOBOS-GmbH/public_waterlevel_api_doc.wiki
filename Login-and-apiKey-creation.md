@@ -28,7 +28,7 @@ none
 | username      | yes             |                 | john_doe        | Your given username.
 | password      | yes             |                 | **********      | Your given password.
 | deviceId      | no              |                 | 91239487239874  | A unique id for the requesting device.
-| deviceType    | no              |                 | UNKNOWN         | Allowed values: UNKNOWN, IOS, ANDROID
+| deviceType    | no              |                 | UNKNOWN         | Suggested value: UNKNOWN. Allowed values: UNKNOWN, IOS, ANDROID
 
 
 ## Example
