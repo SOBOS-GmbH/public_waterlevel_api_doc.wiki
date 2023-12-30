@@ -39,7 +39,7 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 | unit          | cm              | The unit of the threshold. Allowed values are "cm" or "m3s".
 | direction     | ABOVE           | The direction of the threshold. Allowed values are "ABOVE" or "BELOW".
 | daily         | true            | Set this flag to "true" if you want to receive a daily mail with the current waterlevel and discharge value no matter if the threshold is reached or not.
-| billingEmail  | your@mail.com   | This is where we will send the bill for this service to. Set this to "office@sobos.at" if you are a business customer of us. Billing will the be handled through your username.
+| billingEmail  | your@mail.com   | This is where we will send the bill for this service to. Set this to "office@sobos.at" if you are a business customer of us. Billing will then be handled through your username.
 | type          | EMAIL           | Allowed values are "SMS", "EMAIL" or "CALLBACK".
 | value         | your@mail.com   | Target to send the message to. Can be a phone number, email address or Web-URL (depending on what you chose in the field type). For phone numbers always use a country-prefix with a leading "00" e.g. "0043" for Austria.
 | active        | true            | Defines whether this target should be active or not. If this field is set to "false", the target will be deleted.
