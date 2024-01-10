@@ -132,6 +132,6 @@ none
 | 100           | Unknown situation |      |          | Blue	
 |               | Data out of date  |      |          | Gray
 
-HQ<<n>> describes a flood event that has on average a 1 in <<n>> chance (1% probability) of being equaled or exceeded in any given year. See the description of [100-year_flood](https://en.wikipedia.org/wiki/100-year_flood).
+HQ'n' describes a flood event that has on average a 1 in 'n' chance (1% probability) of being equaled or exceeded in any given year. See the description of [100-year_flood](https://en.wikipedia.org/wiki/100-year_flood).
 
 **_Note_**: We freely provide our map marker icons for all combinations of **trend **and **situation** in our [pegelalarm-mapicons](https://github.com/SOBOS-GmbH/pegelalarm-mapicons) Github-repo.
