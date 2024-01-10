@@ -130,7 +130,7 @@ none
 | 40            | Waterlevel causes regional floodings | HQ10 ≤ Q < HQ30 | Alert | Red
 | 50            | Waterlevel causes national floodings | HQ30 ≤ Q < ...  | Alert | Red 
 | 100           | Unknown situation |      |          | Blue	
-|               | Data out of date  |      |          | Gray
+|               | Data out of date (older than 6 hours) |      |          | Gray
 
 HQ'n' describes a flood event that has on average a 1 in 'n' chance (1% probability) of being equaled or exceeded in any given year. See the description of [100-year_flood](https://en.wikipedia.org/wiki/100-year_flood).
 
