@@ -22,8 +22,9 @@ https://api.pegelalarm.at/api/station/1.1/<<unit>>/<<commonId>>/history?<<Parame
 | commonid      | 205641-at       | A unique id for a measurement station.
 | loadStartDate | 01.09.2014T20:39:13%2B0200 | Timestamp from where the requested history starts **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
 | loadEndDate   | 01.10.2014T20:39:13%2B0200 | Timestamp at where the requested history ends **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
-| granularity   | raw, hour, day, month, year, era| Maximum value per time-frame (=granularity). Raw data does not have aggregation but is only available for the most recent 3 months. If you want to access older data, contact us or use granularity hour, day, month or year.
-All parameters are necessary. If you query for era-data, your loadStartDate and loadEndDate must contain 1900-01-01.
+| granularity   | raw, hour, day, month, year, era| Maximum value per time-frame (=granularity). Raw data does not have aggregation but is only available for the most recent 3 months. If you want to access older data, contact us or use granularity hour, day, month or year. If you query for era-data, your loadStartDate and loadEndDate must contain 1900-01-01.
+
+All parameters are mandatory. 
 
 ## HTTP Headers
 | Header name   | Example         | 
