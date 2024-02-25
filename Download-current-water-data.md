@@ -119,6 +119,7 @@ none
 | 10            | Rising water height   | Rising
 | 100           | Unknown water height  | Unknown
 
+A definition of trend can be found in the [FAQs on our website](https://www.sobos.at/de/faqs.php#trend).
 
 ## situation 
 | Code          | Description           | Q       | Group     | Color
