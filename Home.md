@@ -20,9 +20,6 @@ The PegelAlarm REST API provides programmatic access to read, write, ... PegelAl
   * [[Create, read, update or delete a warning region]]
   * [[Register your phone number or email address for flood warnings for a specific region]]
 
-4. Verify your phone-number or email-address
-  * ...
-  * ...
 
 # Provide your gauge- and waterlevel data to PegelAlarm
 1. Use our REST-API to push data directly to our backend servers
