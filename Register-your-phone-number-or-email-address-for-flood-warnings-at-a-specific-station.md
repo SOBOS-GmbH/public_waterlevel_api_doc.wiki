@@ -1,12 +1,12 @@
 Use this service to register a phone number or email address to receive flood warning messages for a specific station (gauge). A warning message is sent, as soon as a station's waterlevel or discharge exceeds your given threshold. Thresholds can monitor either upper- or lower- bounds.
 
-# Register for a flood warning at a specific station
+# Request
 
-## Request method
+## Method
 ```JavaScript
 POST 
 ```
-## Request URI
+## URI
 ```JavaScript
 [https://api.pegelalarm.at/api/uset/3.1/station/threshold](https://api.pegelalarm.at/api/uset/3.1/station/threshold)
 ```
@@ -19,7 +19,7 @@ POST
 
 If you don't have an authentication token yet, learn how [[Creating an authentication token]] works.
 
-## Request body
+## Body
 
 Syntax
 ```JavaScript
@@ -77,6 +77,7 @@ Example
 | value         | 00436644549594   | Target to send the message to. Can be a phone number or email address - depending on what you chose in the field type. For phone numbers always use a country-prefix with a leading "00" e.g. "0043" for Austria.
 | active        | true            | Defines whether this target should be active or not. If this field is set to "false", the target will be deleted.
 
+# Response
 
 ## Response code
 | Code   | Description |
