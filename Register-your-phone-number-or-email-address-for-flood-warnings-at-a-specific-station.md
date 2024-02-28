@@ -17,6 +17,8 @@ POST
 If you don't have an authentication token yet, learn how [[Creating an authentication token]] works.
 
 ## Body
+
+Syntax
 ```JavaScript
 { 
     "commonid":   string,
@@ -34,6 +36,26 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 }
 ```
 
+Example
+```JavaScript
+{
+    "commonid": "205641-at",
+    "threshold": 67.3,
+    "unit": "cm",
+    "direction": "ABOVE",
+    "checkInFutureHours": 0,
+    "description": "Clear basement",
+    "silent": "false",
+    "targets": [ {
+        "type": "SMS",
+        "value": "00436644549594",
+        "active": "true"
+    }
+  ]
+}
+```
+
+
 **NOTE:** No validation is performed on the given email address or phone number. The delivery will just fail, in case of invalid inputs.
 
 ### Attributes
@@ -44,22 +66,16 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 | unit          | cm              | The unit of the threshold. Allowed values are "cm" or "m3s".
 | direction     | ABOVE           | The direction of the threshold. Allowed values are "ABOVE" or "BELOW".
 | checkInFutureHours | 0          | This attribute is not used (yet). Always use "0".
-| description   | Clear basement  | Any text you want to attach to this threshold. This text is not (yet) available in warning -SMS and -emails.
-| billingEmail  | your@mail.com   | This is where we will send the bill for this service to. Set this to "office@sobos.at" if you are a business customer of us. Billing will then be handled through your username.
-| type          | EMAIL           | Allowed values are "SMS", "EMAIL" or "CALLBACK".
-| value         | your@mail.com   | Target to send the message to. Can be a phone number, email address or Web-URL (depending on what you chose in the field type). For phone numbers always use a country-prefix with a leading "00" e.g. "0043" for Austria.
+| description   | Clear basement  | Any text you want to attach to this threshold. This text is not (yet) available in warning-SMS and -emails.
+| type          | SMS| Allowed values are "SMS" and "EMAIL".
+| value         | 00436644549594   | Target to send the message to. Can be a phone number or email address - depending on what you chose in the field type. For phone numbers always use a country-prefix with a leading "00" e.g. "0043" for Austria.
 | active        | true            | Defines whether this target should be active or not. If this field is set to "false", the target will be deleted.
 
-### Permission-Roles
-| Allowed Authorities |
-| ------------------- |
-| TBD                 |
 
 ## Response code
 | Code   | Description |
 | ------ | ----------- |
-| 200100 | New subscription, thresholds created |
-| 200200 | Existing subscription, thresholds updated (old removed, new created) |
-| 200300 | Existing subscription, thresholds removed (old removed, no new created) |
+| 600100 | Station not found |
 | 600400 | Can't create flow threshold due to no current flow value available |
 | 600500 | Can't create height threshold due to no current height value available |
+| 600600 | Station Threshold not found (thrown if ID is provided, but nothing is found) |
