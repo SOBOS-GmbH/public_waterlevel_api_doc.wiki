@@ -18,6 +18,11 @@ https://api.pegelalarm.at/api/uset/1.0/station/threshold/37292910/request-valida
 ```
 
 
+## URL elements
+| Name          | Example(s)      | Description
+| ------------- | --------------- | -----------
+| <target_id>   | 412395318 | The id of the target as delivered when you [[Query your registered flood warnings]].
+
 ## HTTP Headers
 | Header name   | Example         | 
 | ------------- | --------------- |
