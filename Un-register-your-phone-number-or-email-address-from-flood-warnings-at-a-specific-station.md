@@ -7,14 +7,20 @@ Use this service to unregister a phone number or email address to NOT receive fl
 DELETE
 ```
 ## URL
+Syntax
 ```JavaScript
 [https://api.pegelalarm.at/api/uset/3.0/station/threshold/<target_id>](https://api.pegelalarm.at/api/uset/3.0/station/threshold/<TARGET_ID>)
 ```
+Example
+```JavaScript
+[https://api.pegelalarm.at/api/uset/3.0/station/threshold/37292910](https://api.pegelalarm.at/api/uset/3.0/station/threshold/37292910)
+```
+
 
 ## URL Parameters / Filters
 | Name          | Example(s)      | Description
 | ------------- | --------------- | -----------
-| <target_id>   | 37292910   | The id of the target as delivered when
+| <target_id>   | 37292910   | The id of the target as delivered when you [[Query your registered flood warnings]].
 
 
 ## HTTP Headers
