@@ -1,13 +1,13 @@
 Use this service to query all the thresholds you have previously registered with a phone number or email address.
 
-# Query your registered flood warnings
+# Request
 
-## Request method
+## Method
 ```JavaScript
 GET
 ```
 
-## Request URI
+## URI
 ```JavaScript
 [https://api.pegelalarm.at/api/uset/3.1/station/threshold](https://api.pegelalarm.at/api/uset/3.1/station/threshold)
 ```
@@ -19,7 +19,9 @@ GET
 
 If you don't have an authentication token yet, learn how [[Creating an authentication token]] works.
 
-## Response body
+# Response
+
+## Body
 Example
 ```JavaScript
 {
@@ -51,7 +53,7 @@ Example
 }
 ```
 
-### Response attributes
+### Attributes
 | Name          | Example         | Description
 | ------------- | --------------- | ---------------
 | commonid      | 205641-at       | A station's unique identifier. To find out your given station's commonid, use <ul><li> our website at http://earlyfloodalert.com, click on the station and then on 'Share' to see the _**commonid**_ within the presented links or </li><li> our API-service [[Download current water data]] and use the search parameters like _**qWater**_ and/or _**qStationName**_.</li></ul>
@@ -65,8 +67,7 @@ Example
 | value         | 00436644549594   | Target to send the message to. Can be a phone number or email address - depending on what you chose in the field type. For phone numbers always use a country-prefix with a leading "00" e.g. "0043" for Austria.
 | active        | true            | Defines whether this target should be active or not. If this field is set to "false", the target will be deleted.
 
-
-## Response code
+## Codes
 | Code   | Description |
 | ------ | ----------- |
 | 600100 | Station not found |
