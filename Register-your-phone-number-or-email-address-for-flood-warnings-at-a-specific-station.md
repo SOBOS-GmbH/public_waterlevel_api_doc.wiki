@@ -69,7 +69,7 @@ Example
 | direction     | ABOVE           | The direction of the threshold. Allowed values are "ABOVE" or "BELOW".
 | checkInFutureHours | 0          | This attribute is not used (yet). Always use "0".
 | description   | Clear basement  | Any text you want to attach to this threshold. This text is not (yet) available in warning-SMS and -emails.
-| id            | 49471921 | OPTIONAL: id of the target. Do not provide an id when creating a new target or threshold. An id is only needed when updating a threshold/target.
+| id            | 49471921 | OPTIONAL: id of the target. Do not provide an id when creating a new target/threshold. Use the id only for updating a target/threshold.
 | type          | SMS | Allowed values are "SMS" and "EMAIL".
 | value         | 00436644549594   | Target to send the message to. Can be a phone number or email address - depending on what you chose in the field type. For phone numbers always use a country-prefix with a leading "00" e.g. "0043" for Austria.
 | active        | true            | Defines whether this target should be active or not. If this field is set to "false", the target will be deleted.
