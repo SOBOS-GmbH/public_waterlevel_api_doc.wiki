@@ -6,10 +6,16 @@ Use this service to unregister a phone number or email address to NOT receive fl
 ```JavaScript
 DELETE
 ```
-## URI
+## URL
 ```JavaScript
-[https://api.pegelalarm.at/api/uset/3.0/station/threshold/<TARGET_ID>](https://api.pegelalarm.at/api/uset/3.0/station/threshold/<TARGET_ID>)
+[https://api.pegelalarm.at/api/uset/3.0/station/threshold/<target_id>](https://api.pegelalarm.at/api/uset/3.0/station/threshold/<TARGET_ID>)
 ```
+
+## URL Parameters / Filters
+| Name          | Example(s)      | Description
+| ------------- | --------------- | -----------
+| <target_id>   | 37292910   | The id of the target as delivered when
+
 
 ## HTTP Headers
 | Header name   | Example         | 
