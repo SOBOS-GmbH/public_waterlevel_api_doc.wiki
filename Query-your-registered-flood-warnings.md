@@ -9,7 +9,7 @@ GET
 
 ## URL
 ```JavaScript
-[https://api.pegelalarm.at/api/uset/3.1/station/threshold](https://api.pegelalarm.at/api/uset/3.1/station/threshold)
+https://api.pegelalarm.at/api/uset/3.1/station/threshold
 ```
 
 ## HTTP Headers
