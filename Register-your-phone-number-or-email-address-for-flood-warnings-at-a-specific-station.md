@@ -3,10 +3,13 @@ Use this service to register a phone number or email address to receive flood wa
 # Register for a flood warning at a specific station
 
 ## Request method
+```JavaScript
 POST 
-
+```
 ## Request URI
+```JavaScript
 [https://api.pegelalarm.at/api/uset/3.1/station/threshold](https://api.pegelalarm.at/api/uset/3.1/station/threshold)
+```
 
 ## HTTP Headers
 | Header name   | Example         | 
