@@ -31,3 +31,5 @@ If you don't have an authentication token yet, learn how [[Creating an authentic
 | Code   | Description |
 | ------ | ----------- |
 | 600600 | Station Threshold not found |
+
+**Attention:** After you have requested and received the code, you'll need to [[Verify your phone number or email address using the requested code]].
