@@ -77,6 +77,8 @@ Example
 | value         | 00436644549594   | Target to send the message to. Can be a phone number or email address - depending on what you chose in the field type. For phone numbers always use a country-prefix with a leading "00" e.g. "0043" for Austria.
 | active        | true            | Defines whether this target should be active or not. If this field is set to "false", the target will be deleted.
 
+Attention: After you have registered your phone number or email address you'll need to [[Request a code to verify your phone number or email address]].
+
 # Response
 
 ## Response code
