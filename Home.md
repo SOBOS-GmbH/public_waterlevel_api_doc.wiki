@@ -16,6 +16,8 @@ The PegelAlarm REST API provides programmatic access to read, write, ... PegelAl
 2. Register for flood warnings (SMS, Email,..) for a specific **station**
   * [[Query your registered flood warnings]]
   * [[Register your phone number or email address for flood warnings at a specific station]]
+    * [[Request a code to verify your phone number or email address]]
+    * [[Verify your phone number or email address using the requested code]]
   * [[Un-register your phone number or email address from flood warnings at a specific station]]
 
 3. Register for flood warnings (SMS, Email,..) for a specific **region**
