@@ -32,7 +32,7 @@ Syntax
     "description": string,
     "silent":      boolean,
     "targets":        [{
-        "id":     string,
+        "id":     integer,
         "type":   string,
         "value":  string,
         "active": boolean
@@ -51,7 +51,7 @@ Example
     "description": "Clear basement",
     "silent": "false",
     "targets": [ {        
-        "id": "49471921",
+        "id": 49471921,
         "type": "SMS",
         "value": "00436644549594",
         "active": "true"
