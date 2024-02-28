@@ -6,7 +6,7 @@ Use this service to register a phone number or email address to receive flood wa
 ```JavaScript
 POST 
 ```
-## URI
+## URL
 ```JavaScript
 [https://api.pegelalarm.at/api/uset/3.1/station/threshold](https://api.pegelalarm.at/api/uset/3.1/station/threshold)
 ```
