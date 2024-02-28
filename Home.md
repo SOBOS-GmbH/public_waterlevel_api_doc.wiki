@@ -14,13 +14,13 @@ The PegelAlarm REST API provides programmatic access to read, write, ... PegelAl
   * [[Download predicted water data]] of one station
 
 2. Register for flood warnings (SMS, Email,..) for a specific **station**
-  * [[Register your phone number or email address for flood warnings at a specific station]]
   * [[Query your registered flood warnings]]
+  * [[Register your phone number or email address for flood warnings at a specific station]]
+  * [[Un-register your phone number or email address from flood warnings at a specific station]]
 
 3. Register for flood warnings (SMS, Email,..) for a specific **region**
   * [[Create, read, update or delete a warning region]]
   * [[Register your phone number or email address for flood warnings for a specific region]]
-
 
 # Provide your gauge- and waterlevel data to PegelAlarm
 1. Use our REST-API to push data directly to our backend servers
