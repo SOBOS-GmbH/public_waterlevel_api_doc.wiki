@@ -6,6 +6,11 @@ Once you have received your (previously requested) code to your phone or email a
 ```JavaScript
 PUT
 ```
+and
+```JavaScript
+GET
+```
+
 ## URL
 Syntax
 ```JavaScript
@@ -21,7 +26,7 @@ https://api.pegelalarm.at/api/uset/1.0/station/threshold/412395318/validate/7659
 | Name          | Example(s)      | Description
 | ------------- | --------------- | -----------
 | <target_id>   | 412395318 | The id of the target as delivered when you [[Query your registered flood warnings]].
-| < code >        | 765987 | The code you received on your phone or email address from this step: [[Request a code to verify your phone number or email address]].
+| \<code\>        | 765987 | The code you received on your phone or email address from this step: [[Request a code to verify your phone number or email address]].
 
 ## HTTP Headers
 | Header name   | Example         | 
