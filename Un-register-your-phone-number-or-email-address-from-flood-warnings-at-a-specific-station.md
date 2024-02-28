@@ -9,11 +9,11 @@ DELETE
 ## URL
 Syntax
 ```JavaScript
-[https://api.pegelalarm.at/api/uset/3.0/station/threshold/<target_id>](https://api.pegelalarm.at/api/uset/3.0/station/threshold/<TARGET_ID>)
+https://api.pegelalarm.at/api/uset/3.0/station/threshold/<target_id>
 ```
 Example
 ```JavaScript
-[https://api.pegelalarm.at/api/uset/3.0/station/threshold/37292910](https://api.pegelalarm.at/api/uset/3.0/station/threshold/37292910)
+https://api.pegelalarm.at/api/uset/3.0/station/threshold/37292910
 ```
 
 
