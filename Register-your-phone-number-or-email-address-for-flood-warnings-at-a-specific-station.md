@@ -19,7 +19,7 @@ POST
 
 If you don't have an authentication token yet, learn how [[Creating an authentication token]] works.
 
-## Body
+## Request body
 
 Syntax
 ```JavaScript
