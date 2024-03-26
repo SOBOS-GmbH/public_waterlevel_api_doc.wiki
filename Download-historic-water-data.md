@@ -16,6 +16,7 @@ https://api.pegelalarm.at/api/station/1.1/<<unit>>/<<commonId>>/history?<<Parame
 ```
 
 ## URL Parameters
+:exclamation: Parameter names and values are case-sensitive!
 | Name          | Example(s)      | Description
 | ------------- | --------------- | -----------
 | unit          | 'height' or 'flow' | The requested unit. Use 'height' to receive water height in centimeter and 'flow' to receive water discharge in cubic metre per second.
