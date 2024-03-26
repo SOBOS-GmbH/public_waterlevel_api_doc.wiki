@@ -15,6 +15,7 @@ https://api.pegelalarm.at/api/station/1.1/list
 ```
 
 ## URL Parameters / Filters
+:exclamation: Parameter names and values are case-sensitive!
 | Name          | Example(s)      | Description
 | ------------- | --------------- | -----------
 | countryCode   | at, de, uk...   | A lower-case [ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
