@@ -120,7 +120,7 @@ none
 | 10            | Rising water height   | Rising
 | 100           | Unknown water height  | Unknown
 
-A definition of trend can be found in the [FAQs on our website](https://www.sobos.at/de/faqs.php#trend).
+A definition of **trend** can be found in the [FAQs on our website](https://www.sobos.at/de/faqs.php#trend).
 
 ## situation 
 | Code          | Description           | Q       | Group     | Color
@@ -136,4 +136,4 @@ A definition of trend can be found in the [FAQs on our website](https://www.sobo
 
 HQ'n' describes a flood event that has on average a 1 in 'n' chance (1% probability) of being equaled or exceeded in any given year. See the description of [100-year_flood](https://en.wikipedia.org/wiki/100-year_flood).
 
-**_Note_**: We freely provide our map marker icons for all combinations of **trend **and **situation** in our [pegelalarm-mapicons](https://github.com/SOBOS-GmbH/pegelalarm-mapicons) Github-repo.
+**_Note_**: We freely provide our map marker icons for all combinations of **trend ** and **situation** in our [pegelalarm-mapicons](https://github.com/SOBOS-GmbH/pegelalarm-mapicons) Github-repo.
