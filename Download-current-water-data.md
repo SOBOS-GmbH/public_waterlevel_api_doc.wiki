@@ -15,8 +15,8 @@ https://api.pegelalarm.at/api/station/1.1/list
 ```
 
 ## URL Parameters / Filters
-:exclamation: 
- - Parameter names and values are case-sensitive!
+❗Hint 
+ - Parameter names and values are case-sensitive
  - At least one parameter has to be provided.
 
 | Name          | Example(s)      | Description
