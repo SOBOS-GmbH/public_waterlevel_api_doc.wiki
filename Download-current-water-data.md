@@ -128,12 +128,15 @@ A definition of **trend** can be found in the [FAQs on our website](https://www.
 ## situation 
 | Code          | Description           | Q       | Group     | Color
 | ------------- | --------------------- | ------- | --------- | -----
+| -20           | Low waterlevel | depends on source | Normal | Green 
 | -10           | Low or normal waterlevel | JMNQT ≤ Q < MQ | Normal | Green 
 | 10            | Normal or above normal waterlevel | MQ ≤ Q < HQ1 | Normal | Green 
 | 20            | Above normal waterlevel | MQ ≤ Q < HQ1  | Normal | Green
-| 30            | Waterlevel reached first critical level | HQ1 ≤ Q < HQ10 | Warning | Yellow 
+| 30            | Waterlevel reached first critical level | HQ1 ≤ Q < HQ10 | Warning | Yellow
 | 40            | Waterlevel causes regional floodings | HQ10 ≤ Q < HQ30 | Alert | Red
-| 50            | Waterlevel causes national floodings | HQ30 ≤ Q < ...  | Alert | Red 
+| 50            | Waterlevel causes cross-regional floodings | HQ30 ≤ Q < ...  | Alert | Red
+| 60            | Waterlevel causes national floodings | depends on source | Alert | Red 
+| 70            | Waterlevel causes international floodings | depends on source | Alert | Red 
 | 100           | Unknown situation |      |          | Blue	
 |               | Data out of date (older than 6 hours) |      |          | Gray
 
