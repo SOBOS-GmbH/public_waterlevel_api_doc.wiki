@@ -4,7 +4,7 @@ The format is described below. If you have trouble committing data, please conta
 **Attention**: When calling this API all previous forecast values of this station are deleted!
 
 # Request
-PUT http://api.pegelalarm.at/api/station/import/1.0/{{unit}}/{{commonid}}/forecast
+PUT https://api.pegelalarm.at/api/station/import/1.0/{{unit}}/{{commonid}}/forecast
 
 # URL placeholder
 | Name          | Example(s)      | Mandatory | Description
