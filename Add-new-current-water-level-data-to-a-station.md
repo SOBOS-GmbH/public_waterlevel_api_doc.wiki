@@ -2,7 +2,7 @@ Use this service to add a newly measured value of your measuring station to a st
 The format is described below. If you have trouble committing data, please contact us at office@sobos.at.
 
 # Request
-PUT http://api.pegelalarm.at/api/station/import/1.0/{{commonid}}/values
+PUT https://api.pegelalarm.at/api/station/import/1.0/{{commonid}}/values
 
 # URL placeholder
 | Name          | Example(s)      | Mandatory | Description
