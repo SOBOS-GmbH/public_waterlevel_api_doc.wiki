@@ -2,7 +2,7 @@ Use this service to create a data representation of your measuring station in ou
 The format is described below. If you have trouble committing data, please contact us at office@sobos.at.
 
 # Request
-PUT http://api.pegelalarm.at/api/station/import/1.0
+PUT https://api.pegelalarm.at/api/station/import/1.0
 
 # Request body
 ```JavaScript
@@ -55,11 +55,11 @@ PUT http://api.pegelalarm.at/api/station/import/1.0
 | positionKm    | 204.1           | no        | Number of kilometres from/to the origin of this water-body
 | altitudeM     | 365             | no        | 
 | owner         | John Doe        | no        | Your name
-| ownerUrl      | http://...      | no        | Your website
+| ownerUrl      | https://...     | no        | Your website
 | manufacturer  | ACME            | no        | The manufacturer of the measurement station.
-| manufacturerUrl | http://...    | no        | 
-| webcamUrl     | http://...      | no        | 
-| ownerUrl      | http://...      | no        | URL of your website.
+| manufacturerUrl | https://...   | no        | 
+| webcamUrl     | https://...     | no        | 
+| ownerUrl      | https://...     | no        | URL of your website.
 | defaultHeightWarnValue |        | yes        | A threshold value in centimetre when this water-body starts to become dangerous.
 | defaultFlowWarnValue |          | yes        | A threshold value in cubic metres per second when this water-body starts to become dangerous.
 | defaultHeightAlarmValue |       | yes        | A threshold value in centimetre when this water-body becomes seriously dangerous.
