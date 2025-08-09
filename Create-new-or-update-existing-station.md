@@ -65,10 +65,11 @@ PUT https://api.pegelalarm.at/api/station/import/1.0
 | defaultHeightAlarmValue |       | yes        | A threshold value in centimetre when this water-body becomes seriously dangerous.
 | defaultFlowAlarmValue |         | yes        | A threshold value in cubic metres per second when this water-body becomes seriously dangerous.
 
-# HTTP Headers
+# HTTP Request-Headers
 | Header name   | Example         | 
 | ------------- | --------------- |
 | X-AUTH-TOKEN  | wildcharactersappear |
+| Content-Type  | application/json |
 
 If you don't have an authentication token yet, learn how [[Creating an authentication token]] works.
 
