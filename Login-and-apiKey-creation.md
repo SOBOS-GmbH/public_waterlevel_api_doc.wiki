@@ -1,4 +1,4 @@
-Use this service to log into the PegelAlarm system using a username and password. If you don't have a username and password request it at office@sobos.at. We give out free test accounts for developers!
+Use this service to log into the PegelAlarm system using a username and password. If you don't have a username and password request it at https://pegelalarm.at/create_api_user.php or write to office@sobos.at.
 
 # Request
 POST https://api.pegelalarm.at/api/login
@@ -25,7 +25,7 @@ none
 
 | Attribute     | Required        | Default value   | Example         | Description
 | ------------- | --------------- | --------------- | --------------- | -----------
-| username      | yes             |                 | john_doe        | Your given username.
+| username      | yes             |                 | john@email.com  | Your given username (email address).
 | password      | yes             |                 | **********      | Your given password.
 | deviceId      | no              |                 | 91239487239874  | A unique id for the requesting device.
 | deviceType    | no              |                 | UNKNOWN         | Suggested value: UNKNOWN. Allowed values: UNKNOWN, IOS, ANDROID
@@ -35,7 +35,7 @@ none
 _POST https://api.pegelalarm.at/api/login_
 ```JavaScript
 {
-    "username": "johndoe",
+    "username": "john@email.com",
     "password": "honeypot"
 }
 ```
@@ -57,7 +57,7 @@ _POST https://api.pegelalarm.at/api/login_
 ## Attributes
 | Name          | Optional        | Example         | Description
 | ------------- | --------------- | --------------- | -----------
-| username      | no              | john_doe        | Your unique username.
+| username      | no              | john@email.com  | Your unique username (email address).
 | roles         | yes             | ?               | List of roles this user has.
 | realms        | yes             |                 | A list of realm objects.
 | realms.path   | no              | ?               | A realm path.
