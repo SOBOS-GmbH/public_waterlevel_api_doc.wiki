@@ -17,9 +17,7 @@ none
 ```JavaScript
 {
     "username": string,
-    "password": string,
-    "deviceId": string,
-    "deviceType": string
+    "password": string
 }
 ```
 
@@ -27,9 +25,6 @@ none
 | ------------- | --------------- | --------------- | --------------- | -----------
 | username      | yes             |                 | john@email.com  | Your given username (email address).
 | password      | yes             |                 | **********      | Your given password.
-| deviceId      | no              |                 | 91239487239874  | A unique id for the requesting device.
-| deviceType    | no              |                 | UNKNOWN         | Suggested value: UNKNOWN. Allowed values: UNKNOWN, IOS, ANDROID
-
 
 ## Example
 _POST https://api.pegelalarm.at/api/login_
