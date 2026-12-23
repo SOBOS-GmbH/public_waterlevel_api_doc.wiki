@@ -23,7 +23,7 @@ Example value for Mnemonic: test_evaluation
 | countryCode   | AT              | An [ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
 | requestdateFrom | 31.03.2015T07:57:41%2B0200 | Deliver only data that has changed after this given time and date. **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
 | commonid      | "205641-at" or "205641-at,2710080-de" | A station ID, or a comma-separated list of station IDs. 
-| q             | Rhein, Bonn, Krems, Kremsmünster (or parts of these words) | Text search on the following fields: _stationName, water, region_.
+| q             | Rhein, Bonn, Krems, Kremsmünster (or parts of these words) | Text search on the following fields: _stationName, water, region_. Several words, separated by spaces, commas or semicolons, are combined with AND: a station has to contain each of them in at least one of these fields, e.g. `Linz Donau`. Not case-sensitive.
 
 
 ## Body

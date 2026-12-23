@@ -24,7 +24,7 @@ https://api.pegelalarm.at/api/station/1.1/list
 | countryCode   | at, de, uk...   | A lower-case [ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)
 | requestdateFrom | 31.03.2015T07:57:41%2B0200 | Deliver only data that has changed after this given time and date. **Format:** _dd.MM.yyyy'T'HH:mm:ssZ_
 | commonid      | 205641-at,928193-de | A station ID, or a comma-separated list of station IDs.
-| q             | Donau           | Text search on the following fields: _stationName, water, region_
+| q             | Donau           | Text search on the following fields: _stationName, water, region_. Several words, separated by spaces, commas or semicolons, are combined with AND: a station has to contain each of them in at least one of these fields, e.g. `Linz Donau`. Not case-sensitive.
 | qWater        | Donau           | Text search on the following fields: _water_
 | qStationName  | Budapest        | Text search on the following fields: _stationName_
 | qRegion       | Bayern          | Text search on the following fields: _region_
